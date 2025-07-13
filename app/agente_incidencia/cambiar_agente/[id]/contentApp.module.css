@@ -1,0 +1,125 @@
+.content{
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.actionBtns {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.actionBtn {
+    min-width: 150px;
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    color: var(--text-color-secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.selectContainer {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 12px;
+    width: 100%;
+    flex: 2;
+}
+
+.selectContainer .MuiFormControl-root {
+    width: 100%;
+    max-width: 320px; 
+    display: flex;
+    align-items: stretch;
+}
+
+.selectContainer .MuiInputLabel-root {
+    left: 50%;
+    transform: translate(-50%, 9px) scale(1);
+    transform-origin: center;
+}
+
+.selectContainer .MuiInputLabel-shrink {
+    transform: translate(-50%, -9px) scale(0.75);
+}
+
+.selectContainer .MuiOutlinedInput-root {
+    justify-content: center;
+}
+
+
+.selectContainer .p-dropdown {
+    width: 100%;
+    max-width: 100%;
+    height: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 1024px) {
+    .selectContainer {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .selectContainer {
+        width: 100%;
+        min-width: unset;
+    }
+    
+    .selectContainer .MuiFormControl-root {
+        max-width: 100%;
+    }
+}
+
+.selectInput {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid #28a745;
+    border-radius: 6px;
+    height: 3rem; 
+    display: flex;
+    align-items: center;
+}
+
+.selectInput .p-dropdown-label {
+    text-align: center;
+    width: 100%;
+    line-height: 3rem; 
+}
+
+.selectInput .p-dropdown-items {
+    text-align: center;
+}
+
+.value {
+    display: block;
+    color: var(--text-color-primary);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.gridTop {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 10px 0;
+    margin-bottom: 15px;
+}
+
+.gridItem {
+    font-weight: bold;
+    color: var(--text-color-secondary);
+}

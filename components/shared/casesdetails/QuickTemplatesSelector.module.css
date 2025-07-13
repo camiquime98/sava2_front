@@ -1,0 +1,97 @@
+/* components/shared/casesdetails/QuickTemplatesSelector.module.css */
+
+.selectContainer {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.select {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid var(--success-color, #28a745);
+    border-radius: 6px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.selectInput {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid var(--success-color, #28a745);
+    border-radius: 6px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.selectInput .p-dropdown-label {
+    text-align: center;
+    width: 100%;
+    line-height: 3rem;
+}
+
+.selectInput .p-dropdown-items {
+    text-align: center;
+}
+
+.selectInput.p-focus {
+    box-shadow: none;
+    border-color: var(--success-color, #28a745);
+}
+
+.selectContainer .p-dropdown {
+    width: 100%;
+    max-width: 100%;
+    height: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.templateOption {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.templateOption:hover {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+/* Asegurar que PrimeReact mantenga los estilos originales */
+.selectContainer :global(.p-dropdown) {
+    width: 100% !important;
+    height: 48px !important;
+    border: 1px solid var(--success-color, #28a745) !important;
+    border-radius: 6px !important;
+}
+
+.selectContainer :global(.p-dropdown.p-focus) {
+    box-shadow: none !important;
+    border-color: var(--success-color, #28a745) !important;
+}
+
+.selectContainer :global(.p-dropdown-label) {
+    text-align: center !important;
+    padding: 0.75rem !important;
+}
+
+.selectContainer :global(.p-dropdown-panel) {
+    border: 1px solid var(--success-color, #28a745) !important;
+}
+
+.selectContainer :global(.p-dropdown-items) {
+    padding: 0 !important;
+}
+
+.selectContainer :global(.p-dropdown-item) {
+    text-align: center !important;
+    padding: 0.75rem !important;
+}
+
+.selectContainer :global(.p-dropdown-item:hover) {
+    background-color: rgba(40, 167, 69, 0.1) !important;
+}

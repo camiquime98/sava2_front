@@ -1,0 +1,267 @@
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 30px 0;
+}
+
+.content .table {
+    width: 80%;
+}
+
+.estadoBadge {
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--background-color-primary);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.errorDialog {
+    background-color: var(--background-color-six);
+    border: 1px solid var(--background-color-six);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: var(--text-color-third);
+    padding: 7px;
+    padding-left: 15px;
+}
+
+.textDialog {
+
+    border: 1px solid var(--border-color-primary);
+    padding: 20px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding-left: 15px;
+}
+
+.estadoNuevo {
+    background-color: var(--lms_caso_estado_nuevo);
+}
+
+.estadoEnProceso {
+    background-color: var(--lms_caso_estado_escalado);
+}
+
+.estadoPendiente {
+    background-color: var(--lms_caso_estado_pendiente);
+    /* Amarillo */
+}
+
+.estadoEscalado {
+    background-color: var(--lms_caso_estado_escalado);
+    /* Violeta */
+}
+
+.estadoCerrado {
+    background-color: var(--lms_caso_estado_solucionado);
+    /* Rojo */
+}
+
+.estadoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado);
+    /* Verde */
+}
+
+.estadoExpirado {
+    background-color: var(--lms_caso_estado_expirado);
+    /* Gris oscuro */
+}
+
+.estadoDefault {
+    background-color: var(--lms_caso_estado_cerrado);
+    /* Gris por defecto */
+}
+
+
+.nav {
+    display: flex;
+    border-bottom: 1px solid var(--border-color-primary);
+    margin-bottom: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.contentSection {
+    margin: 20px auto;
+    width: 90%;
+    text-align: justify
+}
+
+.tabButton {
+    padding: 10px 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    outline: none;
+    transition: border-bottom 0.3s, color 0.3s;
+    color: var(--text-color-primary);
+    font-weight: bold;
+}
+
+.activeTab {
+    border-bottom: 3px solid var(--background-color-six);
+    color: var(--text-color-secondary);
+}
+
+/* Contenedor de todo el header de filtros */
+.headerFilters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--background-color-seven);
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color-primary);
+}
+
+/* Botón Filtrar */
+.btnFilter {
+    background-color: var(--background-color-secondary)
+        /* fondo blanco */
+    ;
+    color: var(--background-color-fifth);
+    /* texto verde */
+    border: 1px solid var(--background-color-fifth);
+    /* borde verde */
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    /* para alinear icono y texto */
+    align-items: center;
+    gap: 0.5rem;
+    /* espacio entre icono y label */
+}
+
+/* Botón Exportar */
+.btnExport {
+    background-color: var(--background-color-secondary);
+    /* fondo blanco */
+    color: var(--background-color-fifth);
+    /* texto verde */
+    border: 1px solid var(--background-color-fifth);
+    /* borde verde */
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* espacio icono-texto */
+}
+
+.calendar,
+.p-dropdown,
+.p-inputtext {
+    flex: 1 1 150px;
+    min-width: 150px;
+}
+
+/* Botones de filtrar y exportar */
+.btnFilter,
+.btnExport {
+    height: 2.5rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+}
+
+.btnHallazgo {
+    height: 2.5rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    font-size: 14px;
+    border: 1px solid var(--background-color-secondary)
+}
+
+.caso {
+    color: var(--text-color-secondary);
+}
+
+.casoSpan {
+    color: var(--text-color-primary);
+
+}
+
+.modal {
+    padding: 20px;
+    color: var(--text-color-primary);
+}
+
+.linea {
+    border: 1px solid var(--background-color-six);
+}
+
+.modalPrincipal {
+    padding: 10px;
+    color: var(--text-color-primary);
+}
+
+/* Separador que empuja el buscador a la derecha */
+.searchWrapper {
+    margin-left: auto;
+}
+
+/* Padding y tamaño de letra más pequeño para los inputs de fecha */
+.calendarInput :global(.p-inputtext),
+.calendarInput :global(.p-inputtext[readonly]) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-datepicker-trigger) {
+    padding: 0.5rem;
+}
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid var(--background-color-fifth);
+    width: 200px;
+    transition: border-color .2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--background-color-fifth);
+    box-shadow: 0 0 0 2px var(--background-color-primary)
+}
+
+/* Dentro del contenedor headerFilters, apuntamos al trigger del DatePicker */
+.headerFilters :global(.p-datepicker-trigger) {
+    background-color: var(--background-color-fifth) !important;
+    /* verde SAVA */
+    color: var(--background-color-secondary) !important;
+    /* icono en blanco */
+    border-radius: 4px 0 0 4px;
+    /* redondeo izquierdo para integrarse */
+    padding: 0.75rem;
+    /* mismo padding que el botón */
+}
+
+/* Y el input mismo manténlo blanco con borde verde */
+.headerFilters :global(.p-inputtext[readonly]) {
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--background-color-fifth) !important;
+    border-left: none;
+    /* para que el borde entre input y trigger no duplique */
+    border-radius: 0 4px 4px 0;
+    /* redondeo derecho */
+}
+
+.p-datepicker-trigger .p-button .p-component .p-button-icon-only {
+    border: 1px solid var(--background-color-fifth);
+}

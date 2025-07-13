@@ -1,0 +1,224 @@
+/* Contenedor principal */
+.content {
+    padding: 1.5rem;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.headerFilters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.headerFilters :global(.p-datepicker-trigger) {
+    background-color: #5ba730 !important;
+    color: #fff !important;
+    border-radius: 4px 0 0 4px;
+    padding: 0.75rem;
+}
+
+.headerFilters :global(.p-inputtext[readonly]) {
+    background-color: #fff;
+    border: 1px solid #5ba730 !important;
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+}
+
+.btn {
+    background-color: #fff;
+    color: #5ba730;
+    border: 1px solid #5ba730;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn:hover {
+    background-color: #e9ecef !important;
+}
+
+.searchWrapper {
+    margin-left: auto;
+}
+
+.moduleDescription {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--text-color-secondary);
+}
+
+.moduleTitle {
+    color: var(--text-color);
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    font-family: var(--font-family);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .content {
+        padding: 1rem;
+    }
+
+    .moduleTitle {
+        font-size: 1.25rem;
+    }
+
+}
+
+.moduleInfo {
+    color: var(--text-color-primary);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    font-family: var(--font-family);
+}
+
+.moduleInfoHighlight {
+    color: var(--text-color);
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    font-family: var(--font-family);
+    border-left: 3px solid var(--primary-color);
+    padding-left: 0.75rem;
+    margin-left: 0.25rem;
+}
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid #5ba730;
+    width: 200px;      
+    transition: border-color .2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #5ba730;
+    box-shadow: 0 0 0 2px rgba(92,106,196,0.2);
+}
+
+.moduleDescription {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--text-color-secondary);
+}
+
+.sectionInputs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.fullWidth {
+    grid-column: span 2;
+}
+
+.cardContainer {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.placeholderTag {
+    background-color: #e6ffed;
+    color: #2f855a;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+}
+
+.sectionTitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.sectionSubtitle {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #34495e;
+    margin-bottom: 0.75rem;
+}
+
+.cardContainer {
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.analisisCard {
+    margin-top: 2rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: #f9f9f9;
+}
+
+.statItem {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.statValue {
+    font-size: 1.75rem;
+    font-weight: bold;
+}
+
+.statLabel {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.validCount {
+    color: #16a34a; /* green-600 */
+}
+
+.totalCount {
+    color: #2563eb; /* blue-600 */
+}
+
+.invalidCount {
+    color: #ea580c; /* orange-600 */
+}
+
+.duplicateCount {
+    color: #dc2626; /* red-600 */
+}
+
+.tagContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}

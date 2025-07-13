@@ -1,0 +1,735 @@
+/* CasosMasivosTable.module.css */
+
+.tableContainer {
+    background-color: var(--background-color-secondary);
+    border-radius: 8px;
+    overflow: visible; /* Cambiar de hidden a visible para permitir dropdowns */
+    border: 1px solid var(--border-color-primary);
+    position: relative;
+}
+
+.dataTable {
+    font-family: inherit;
+    position: relative;
+}
+
+/* Asegurar que el DataTable tenga overflow visible para los dropdowns */
+.dataTable :global(.p-datatable-wrapper) {
+    overflow: visible;
+}
+
+.dataTable :global(.p-datatable-table) {
+    overflow: visible;
+}
+
+/* Estilos para las celdas */
+.idCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.idNumber {
+    font-weight: 600;
+    color: var(--text-color-fourth);
+    font-size: 0.9rem;
+}
+
+.tituloCell {
+    max-width: 250px;
+}
+
+.tituloText {
+    display: block;
+    font-weight: 500;
+    color: var(--text-color-fourth);
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: help;
+}
+
+.fechaCell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.fechaCell span {
+    font-weight: 500;
+    color: var(--text-color-fourth);
+    font-size: 0.875rem;
+}
+
+.fechaCell small {
+    color: var(--text-color-primary);
+    font-size: 0.75rem;
+}
+
+.categoriaCell {
+    display: flex;
+    justify-content: center;
+}
+
+.categoriaBadge {
+    background-color: var(--background-color-secondary) !important;
+    color: var(--text-color-secondary) !important;
+    border: 1px solid var(--text-color-secondary) !important;
+}
+
+.estadoCell {
+    display: flex;
+    justify-content: center;
+}
+
+.estadoBadge {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--background-color-primary);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    width: 120px;
+    justify-content: center;
+}
+
+.estadoNuevo {
+    background-color: var(--lms_caso_estado_nuevo);
+}
+
+.estadoEnProceso {
+    background-color: var(--lms_caso_estado_enproceso);
+}
+
+.estadoPendiente {
+    background-color: var(--lms_caso_estado_pendiente);
+}
+
+.estadoEscalado {
+    background-color: var(--lms_caso_estado_escalado);
+}
+
+.estadoCerrado {
+    background-color: var(--lms_caso_estado_cerrado);
+}
+
+.estadoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado);
+}
+
+.estadoExpirado {
+    background-color: var(--lms_caso_estado_expirado);
+}
+
+.estadoDefault {
+    background-color: var(--lms_caso_estado_cerrado);
+}
+
+.descripcionCell {
+    max-width: 350px;
+}
+
+.descripcionText {
+    line-height: 1.4;
+    color: var(--text-color-primary);
+    font-size: 0.875rem;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    cursor: help;
+}
+
+.archivosCell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 150px;
+}
+
+.noFiles {
+    color: var(--text-color-primary);
+    font-style: italic;
+    font-size: 0.875rem;
+}
+
+.archivoItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem;
+    border-radius: 4px;
+    background-color: var(--background-color-seventh);
+}
+
+.imagenPreview {
+    position: relative;
+    cursor: pointer;
+}
+
+.imagenThumbnail {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--border-color-primary);
+}
+
+.archivoLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--text-color-primary);
+    font-size: 0.8rem;
+    transition: color 0.2s;
+}
+
+.archivoLink:hover {
+    color: var(--text-color-secondary);
+}
+
+.fileName {
+    max-width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fileIcon,
+.downloadIcon {
+    font-size: 1rem !important;
+    color: var(--text-color-primary);
+}
+
+.downloadIcon {
+    margin-left: auto;
+}
+
+.accionesCell {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.actionBtn {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 6px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    border: 1px solid var(--border-color-primary) !important;
+}
+
+.generateBtn {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--text-color-third) !important;
+    border-color: var(--background-color-fifth) !important;
+}
+
+.generateBtn:hover {
+    background-color: var(--background-color-six) !important;
+    transform: translateY(-1px) !important;
+}
+
+.deleteBtn {
+    background-color: #dc3545 !important;
+    color: var(--text-color-third) !important;
+    border-color: #dc3545 !important;
+}
+
+.deleteBtn:hover {
+    background-color: #c82333 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* Estilos para contenido expandido */
+.expandedContent {
+    padding: 1.5rem;
+    background-color: var(--background-color-seventh);
+    border-top: 1px solid var(--border-color-primary);
+}
+
+.expandedSection {
+    margin-bottom: 1.5rem;
+}
+
+.expandedSection:last-child {
+    margin-bottom: 0;
+}
+
+.expandedSection h4 {
+    margin: 0 0 0.75rem 0;
+    color: var(--text-color-fourth);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.fullDescription {
+    line-height: 1.6;
+    color: var(--text-color-primary);
+    padding: 1rem;
+    background-color: var(--background-color-secondary);
+    border-radius: 6px;
+    border: 1px solid var(--border-color-primary);
+}
+
+.archivosExpanded {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.archivoExpandedItem {
+    padding: 1rem;
+    background-color: var(--background-color-secondary);
+    border-radius: 6px;
+    border: 1px solid var(--border-color-primary);
+    transition: transform 0.2s;
+}
+
+.archivoExpandedItem:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px var(--shadow-color-secondary);
+}
+
+.imagenExpandedPreview {
+    text-align: center;
+}
+
+.imagenExpandedThumbnail {
+    width: 100%;
+    max-width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 0.5rem;
+}
+
+.archivoExpandedName {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--text-color-primary);
+    text-align: center;
+    word-break: break-word;
+}
+
+.archivoExpandedLink {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--text-color-primary);
+    text-align: center;
+}
+
+.archivoExpandedLink:hover {
+    color: var(--text-color-secondary);
+}
+
+.fileExpandedIcon {
+    font-size: 2rem !important;
+    color: var(--text-color-primary);
+}
+
+.downloadExpandedIcon {
+    font-size: 1.25rem !important;
+    color: var(--text-color-secondary);
+}
+
+/* Estados de carga y vacío */
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    background-color: var(--background-color-secondary);
+    border-radius: 8px;
+    color: var(--text-color-primary);
+}
+
+.loadingContainer p {
+    margin-top: 1rem;
+    font-size: 1rem;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: var(--background-color-secondary);
+    border-radius: 8px;
+    color: var(--text-color-primary);
+}
+
+.emptyIcon {
+    margin-bottom: 1rem;
+}
+
+.emptyState h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+    color: var(--text-color-fourth);
+}
+
+.emptyState p {
+    margin: 0 0 0.5rem 0;
+    font-size: 0.9rem;
+    opacity: 0.7;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tableContainer {
+        border-radius: 0;
+        margin: 0 -1rem;
+    }
+    
+    .dataTable {
+        font-size: 0.875rem;
+    }
+    
+    .accionesCell {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    
+    .actionBtn {
+        width: 28px !important;
+        height: 28px !important;
+    }
+    
+    .archivosExpanded {
+        grid-template-columns: 1fr;
+    }
+    
+    .expandedContent {
+        padding: 1rem;
+    }
+    
+    .tituloCell {
+        max-width: 150px;
+    }
+    
+    .descripcionCell {
+        max-width: 200px;
+    }
+    
+    /* Ajustes específicos para el paginador en móviles */
+    .tableContainer :global(.p-paginator) {
+        padding: 0.75rem;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .tableContainer :global(.p-paginator .p-dropdown) {
+        min-width: 5rem;
+        height: 2rem;
+    }
+    
+    .tableContainer :global(.p-paginator .p-dropdown .p-dropdown-label) {
+        line-height: 2rem;
+        font-size: 0.875rem;
+        padding: 0 1.5rem 0 0.75rem;
+    }
+    
+    .tableContainer :global(.p-paginator .p-paginator-pages),
+    .tableContainer :global(.p-paginator .p-paginator-element),
+    .tableContainer :global(.p-paginator .p-paginator-current) {
+        height: 2rem;
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .fechaCell {
+        font-size: 0.8rem;
+    }
+    
+    .tituloText {
+        font-size: 0.875rem;
+    }
+    
+    .descripcionText {
+        font-size: 0.8rem;
+    }
+    
+    .archivoItem {
+        padding: 0.125rem;
+    }
+    
+    .fileName {
+        max-width: 80px;
+    }
+}
+
+/* Estilos globales para PrimeReact DataTable */
+.tableContainer :global(.p-datatable) {
+    border: none;
+}
+
+.tableContainer :global(.p-datatable-header) {
+    background: var(--background-color-seventh);
+    border: none;
+    border-bottom: 1px solid var(--border-color-primary);
+    padding: 1rem;
+}
+.tableSection {
+    background: var(--background-color-secondary);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 10px;
+    padding-bottom: 3rem; /* Extra espacio para el paginador */
+    position: relative;
+    overflow: visible; /* Permitir que el dropdown se muestre fuera del contenedor */
+}
+.tableContainer :global(.p-datatable-thead > tr > th) {
+    background: var(--scroll-bar-color);
+    color: var(--text-color-fourth);
+    border: none;
+    border-bottom: 2px solid var(--border-color-primary);
+    padding: 0.75rem;
+    font-weight: 600;
+}
+.categoriaSinCategoria {
+    color: var(--text-color-secondary, #888);
+    font-style: italic;
+    padding: 0 0.5rem;
+}
+.tableContainer :global(.p-datatable-tbody > tr > td) {
+    border: none;
+    border-bottom: 1px solid var(--border-color-third);
+    padding: 0.75rem;
+}
+
+.tableContainer :global(.p-datatable-tbody > tr:hover) {
+    background: var(--background-color-seventh);
+}
+
+
+/* Elevar la capa de los dropdowns u overlays al máximo */
+.tableContainer :global(.p-dropdown-panel),
+.tableContainer :global(.p-datepicker),
+.tableContainer :global(.p-autocomplete-panel),
+.tableContainer :global(.p-overlaypanel) {
+    z-index: 9999 !important;
+}
+
+/* Estilos específicos para el paginador */
+.tableContainer :global(.p-paginator) {
+    background: var(--background-color-seventh);
+    border: none;
+    border-top: 1px solid var(--border-color-primary);
+    padding: 1rem;
+    position: relative;
+    z-index: 10;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown) {
+    min-width: 6rem;
+    height: 2.5rem;
+    border-radius: 4px;
+    position: relative;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown .p-dropdown-label) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 2rem 0 1rem;
+    text-align: center;
+    line-height: 2.5rem;
+    font-size: 1rem;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown .p-dropdown-trigger) {
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown .p-dropdown-trigger-icon) {
+    font-size: 0.75rem;
+}
+
+.tableContainer :global(.p-paginator .p-paginator-pages),
+.tableContainer :global(.p-paginator .p-paginator-element),
+.tableContainer :global(.p-paginator .p-paginator-current) {
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown:not(.p-disabled):hover),
+.tableContainer :global(.p-paginator .p-paginator-element:not(.p-disabled):hover) {
+    background: #f8f9fa;
+    border-color: #dee2e6;
+}
+
+/* Estilos específicos para el dropdown del paginador */
+.tableContainer :global(.p-paginator .p-dropdown) {
+    position: relative;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-panel) {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 9999 !important;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    min-width: 100%;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-items) {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-item) {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-item:hover) {
+    background-color: #f8f9fa;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-item.p-highlight) {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--text-color-third) !important;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-item.p-highlight:hover) {
+    background-color: var(--background-color-six) !important;
+    color: var(--text-color-third) !important;
+}
+
+.tableContainer :global(.p-paginator .p-dropdown-item.p-highlight:focus) {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--text-color-third) !important;
+    outline: 2px solid var(--background-color-fifth) !important;
+    outline-offset: -2px !important;
+}
+
+.tableContainer :global(.p-paginator .p-paginator-page.p-highlight) {
+    background: var(--background-color-fifth);
+    color: var(--text-color-third);
+}
+
+.tableSection {
+    background: var(--background-color-secondary);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 10px;
+    padding-bottom: 2.5rem; /* Extra espacio para el paginador */
+}
+
+.paginatorFix {
+    z-index: 100 !important;
+    position: relative;
+}
+
+
+
+.tableLoader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    border-radius: 8px;
+    backdrop-filter: blur(1px);
+}
+
+.tableLoaderContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.tableLoaderSpinner {
+    position: relative;
+    width: 70px;
+    height: 70px;
+}
+
+.tableLoaderRing {
+    position: absolute;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.tableLoaderRing1 {
+    width: 100%;
+    height: 100%;
+    border-top-color: var(--text-color-primary);
+    animation: spin 2s linear infinite;
+}
+
+.tableLoaderRing2 {
+    width: 75%;
+    height: 75%;
+    border-top-color: var(--text-color-secondary);
+    animation: spin 1.5s linear infinite reverse;
+}
+
+.tableLoaderRing3 {
+    width: 50%;
+    height: 50%;
+    border-top-color: var(--text-color-fourth);
+    animation: spin 1s linear infinite;
+}
+
+.tableLoaderMessage {
+    font-size: 14px;
+    color: var(--text-color-secondary);
+    font-weight: 500;
+    text-align: center;
+    white-space: nowrap;
+    margin-top: 8px;
+}
+
+@keyframes spin {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}

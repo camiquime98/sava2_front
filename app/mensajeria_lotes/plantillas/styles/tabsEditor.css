@@ -1,0 +1,70 @@
+.editor-container {
+    margin: 0.2rem 0;
+    border-radius: 8px;
+}
+
+.custom-tabview {
+    padding: 0.5rem;
+}
+
+.custom-tabview .p-tabview-nav {
+    display: flex;
+    justify-content: center;
+    border: none;
+    background-color: var(--surface-ground);
+    padding: 0.5rem;
+}
+
+.custom-tabview .p-tabview-nav li {
+    margin: 0;
+    position: relative;
+}
+
+.custom-tabview .p-tabview-nav-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    border: 1px solid var(--surface-border);
+    border-radius: 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    text-decoration: none;
+    color: var(--text-color-primary);
+    background-color: transparent;
+}
+
+.custom-tabview .p-tabview-nav-link:hover {
+    background-color: var(--surface-hover);
+    border-color: var(--surface-hover);
+}
+
+.custom-tabview .p-tabview-selected .p-tabview-nav-link {
+    color: var(--text-color-secondary);
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid var(--text-color-secondary);
+    font-weight: 600;
+}
+
+.custom-tabview .p-tabview-nav-link:not(.p-disabled):focus {
+    box-shadow: none;
+    background-color: var(--surface-hover);
+}
+
+.tab-icon {
+    font-size: 1.2rem !important;
+    margin-right: 0.5rem;
+}
+
+.editor-content {
+    padding: 1 rem;
+    background-color: var(--surface-card);
+    border-radius: 6px;
+    margin-top: 1rem;
+}
+
+.p-tabview-panels {
+    padding: 1.5rem !important;
+}

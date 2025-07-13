@@ -1,0 +1,302 @@
+/* Contenedor principal */
+.dashboardContainer {
+    padding: 1.5rem;
+    background-color: #E6E6E6;
+}
+
+/* Filtros */
+.filterContainer {
+    margin-bottom: 2rem;
+}
+
+.p-button {
+    background-color: #002d4d !important; /* Color institucional primario */
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 5px;
+}
+
+.calendarFullWidth .p-datepicker-trigger {
+    background-color: #002d4d !important; /* Color institucional primario */
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 5px;
+}
+
+.calendarFullWidth .p-datepicker-trigger:hover {
+    background-color: #5ba730 !important; /* Color institucional secundario */
+    color: white;
+
+    
+}
+
+.filterCard {
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    background-color: white;
+}
+
+.filterGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.filterItem {
+    display: flex;
+    flex-direction: column;
+    width: 150%;
+}
+
+.filterLabel {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #002d4d; /* Color institucional primario */
+}
+
+.calendarFullWidth {
+    width: 40%;
+    color: #5ba730; /* Color institucional secundario */
+    border: 1px solid var(--text-color-secondary);
+    padding: 5px; /* Color institucional primario */
+}
+
+.buttonFullWidth {
+    width: 100%;
+    margin-top: 1.75rem;
+}
+
+.filterButton {
+    display: flex;
+    align-items: flex-end;
+}
+
+.dividerClear {
+    height: 1px;
+    background-color: #E6E6E6; /* Color institucional terciario */
+    width: 100%;
+    margin: 1.5rem 0;
+}
+
+/* Grid de tarjetas */
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.25rem;
+}
+
+/* Tarjeta personalizada */
+.customCard {
+    height: 180px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    background-color: white;
+}
+
+.customCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.cardTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #002d4d; /* Color institucional primario */
+}
+
+.cardValue {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #002d4d; /* Color institucional primario */
+}
+
+.cardIcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.actionText {
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+    color: #002d4d; /* Color institucional primario */
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+/* Colores para tarjetas */
+.cardTotal {
+    background: linear-gradient(45deg, white, #E6E6E6); /* Color institucional terciario */
+}
+
+.cardTotal .cardIcon {
+    color: #002d4d; /* Color institucional primario */
+}
+
+.cardNew {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #5ba730; /* Color institucional secundario */
+}
+
+.cardNew .cardIcon {
+    color: #5ba730; /* Color institucional secundario */
+}
+
+.cardOpen {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #002d4d; /* Color institucional primario */
+}
+
+.cardOpen .cardIcon {
+    color: #002d4d; /* Color institucional primario */
+}
+
+.cardProgress {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #5ba730; /* Color institucional secundario */
+}
+
+.cardProgress .cardIcon {
+    color: #5ba730; /* Color institucional secundario */
+}
+
+.cardResolved {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #002d4d; /* Color institucional primario */
+}
+.cardExpirated {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #002d4d; /* Color institucional primario */
+}
+
+.cardResolved .cardIcon {
+    color: #002d4d; /* Color institucional primario */
+}
+
+.buttomFormat {
+    color: var(--text-color-secondary); /* Color institucional primario */
+    font-size: 1rem;
+    margin-left: 2vh;
+    padding: 10px 20px;
+    background-color: transparent !important;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    border: 1px solid var(--text-color-secondary); /* Color institucional primario */
+    display: flex;
+    align-items: center;
+    width: 40%;
+}
+
+.buttomFormat:hover {
+    background-color: #5ba730 !important; /* Color institucional secundario */
+    color: white;
+    border-color: #5ba730; /* Color institucional secundario */
+}
+
+.cardClosed {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #002d4d; /* Color institucional primario */
+}
+
+.cardAnulated {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid black; /* Color institucional negro */
+}
+
+.cardClosed .cardIcon {
+    color: #002d4d; /* Color institucional primario */
+}
+
+.cardEscalated {
+    background: linear-gradient(45deg, white, #E6E6E6);
+    border-left: 4px solid #5ba730; /* Color institucional secundario */
+}
+
+.cardEscalated .cardIcon {
+    color: #5ba730; /* Color institucional secundario */
+}
+
+/* Indicador de carga */
+.loaderContainer {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 0;
+}
+
+/* Media queries para responsividad */
+@media (max-width: 1200px) {
+    .cardGrid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .filterGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 991px) {
+    .cardGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .filterGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .filterButton {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 767px) {
+    .cardGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .filterGrid {
+        grid-template-columns: 1fr;
+    }
+    
+    .filterButton {
+        grid-column: auto;
+    }
+    
+    .buttonFullWidth {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .cardGrid {
+        grid-template-columns: 1fr;
+    }
+    
+    .customCard {
+        height: 130px;
+    }
+    
+    .cardValue {
+        font-size: 1.75rem;
+    }
+}

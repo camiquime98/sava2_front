@@ -1,0 +1,184 @@
+/* components/shared/casesdetails/ChangeCaseTypeModal.module.css */
+
+.modal {
+    z-index: 1300;
+}
+
+.modalPaper {
+    border-radius: 8px !important;
+    max-width: 600px;
+    width: 100%;
+}
+
+.modalTitle {
+    background-color: #39A900 !important;
+    color: white !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 16px 24px !important;
+}
+
+.modalTitleContent {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.modalTitleIcon {
+    margin-right: 8px;
+}
+
+.closeButton {
+    color: white !important;
+    min-width: auto !important;
+    padding: 4px !important;
+}
+
+.closeButton:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.modalContent {
+    padding: 24px !important;
+}
+
+.currentCaseInfo {
+    background-color: #f0f8ff !important;
+    padding: 16px !important;
+    border-radius: 4px !important;
+    border-left: 4px solid #2196f3 !important;
+    margin-bottom: 20px !important;
+}
+
+.currentCaseTitle {
+    color: #1976d2 !important;
+    margin-bottom: 8px !important;
+    font-weight: 600 !important;
+}
+
+.currentCaseGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.currentCaseItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.currentCaseLabel {
+    font-weight: bold !important;
+    font-size: 0.875rem;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.currentCaseValue {
+    color: #1976d2 !important;
+    font-weight: bold !important;
+    font-size: 0.875rem;
+}
+
+.formControl {
+    width: 100% !important;
+    margin: 16px 0 !important;
+}
+
+.selectLabel {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.selectIcon {
+    font-size: 1rem !important;
+}
+
+.select {
+    width: 100% !important;
+}
+
+.loadingContainer {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    color: #ff9800;
+    gap: 8px;
+}
+
+.loadingText {
+    font-size: 0.75rem !important;
+}
+
+.modalActions {
+    padding: 16px 24px !important;
+    background-color: #39A900 !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    gap: 8px !important;
+}
+
+.cancelButton {
+    margin-right: 8px !important;
+    color: white !important;
+    border-color: white !important;
+}
+
+.cancelButton:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-color: white !important;
+}
+
+.submitButton {
+    background-color: var(--text-color-fourth);
+    color: white !important;
+    min-width: 140px !important;
+}
+
+.submitButton:hover {
+    background-color: var(--text-color-fourth);
+}
+
+.submitButton:disabled {
+    background-color: var(--text-color-fourth);
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.loadingIcon {
+    margin-right: 8px !important;
+    color: white !important;
+}
+
+.submitIcon {
+    margin-right: 8px !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modalPaper {
+        margin: 16px;
+        max-width: calc(100% - 32px);
+    }
+    
+    .currentCaseGrid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .modalContent {
+        padding: 16px !important;
+    }
+    
+    .modalActions {
+        padding: 12px 16px !important;
+        flex-direction: column-reverse;
+    }
+    
+    .cancelButton,
+    .submitButton {
+        width: 100% !important;
+        margin: 4px 0 !important;
+    }
+}

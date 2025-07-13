@@ -1,0 +1,70 @@
+.content{
+    
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+.slider{
+    margin-top: 30px;
+    padding: 8px;
+}
+
+/* contenedor total */
+.content {
+padding: 1.5rem;
+}
+
+/* contenedor del slider */
+.slider {
+background: #fff;
+border-radius: 8px;
+padding: 2rem;
+}
+
+/* grid de dos columnas para las categorías */
+.sectionTitle {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 2rem;
+margin-top: 2rem;
+}
+
+/* título de categoría */
+.faqItem h3 {
+color: #5ba730;
+font-size: 1.25rem;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 0.75rem;
+border-bottom: 2px solid #5ba730;
+padding-bottom: 0.25rem;
+}
+
+/* cada pregunta */
+.faqItem p {
+margin: 0.5rem 0;
+padding-left: 1.5rem;
+position: relative;
+color: #76809a;
+font-size: 0.85rem;
+line-height: 1.4;
+}
+
+/* viñeta verde delante de cada pregunta */
+.faqItem p::before {
+content: "•";
+color: #5ba730;
+position: absolute;
+left: 0;
+top: 0;
+font-size: 1.2rem;
+line-height: 1;
+}
+
+@media (max-width: 600px) {
+.sectionTitle {
+    grid-template-columns: 1fr;
+}
+}

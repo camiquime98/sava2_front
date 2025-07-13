@@ -1,0 +1,537 @@
+/* ===== ESTILOS GENERALES PARA INCIDENCIAS POR PERÍODO ===== */
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.mainContainer {
+    padding: 20px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 30px 0;
+}
+
+.content .table {
+    width: 80%;
+}
+
+/* ===== TÍTULOS DE SECCIÓN ===== */
+.sectionTitle {
+    margin-bottom: 20px;
+}
+
+.sectionTitle h2 {
+    color: var(--text-color-secondary);
+    font-weight: 300;
+    font-size: 1.8rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== CONTENEDOR DE FILTROS GUARDADOS ===== */
+.savedFiltersContainer {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.savedFiltersRow {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filterSelectorGroup {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* ===== CONTENEDOR DE FILTROS ===== */
+.filtersContainer {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-color-primary);
+}
+
+.gridFilters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.filtersColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.filterGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filterLabel {
+    font-weight: 600;
+    color: var(--text-color-secondary);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* ===== CAJA DE FILTROS ===== */
+.filterBox {
+    display: flex;
+    width: 130px;
+    min-height: 35px;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--background-color-primary);
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    padding-left: 10px;
+    color: var(--text-color-primary);
+    font-size: 14px;
+}
+
+.tituloFiltro {
+    margin-left: 8px;
+    font-weight: 500;
+}
+
+/* ===== INPUTS Y SELECTS ===== */
+.filterInput,
+.filterSelect,
+.filterCalendar,
+.filterMultiSelect,
+.searchInputFilter {
+    width: 100%;
+    height: 40px;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.filterInput:focus,
+.filterSelect:focus,
+.filterCalendar:focus,
+.searchInputFilter:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+}
+
+/* ===== CALENDAR STYLES ===== */
+.calendar, 
+.calendarInput {
+    flex: 1 1 150px; 
+    min-width: 150px;
+    width: 100%;
+}
+
+.calendarInputDate {
+    border: 1px solid var(--border-color-primary);
+}
+
+.calendarInput :global(.p-inputtext),
+.calendarInput :global(.p-inputtext[readonly]) {
+    padding: 0.5rem;       
+    font-size: 0.875rem;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-datepicker-trigger) {
+    padding: 0.5rem;
+    background-color: var(--background-color-fifth) !important;
+    color: var(--background-color-secondary) !important;
+    border-radius: 4px 0 0 4px;
+}
+
+/* ===== DROPDOWN Y MULTISELECT ===== */
+.calendarInput :global(.p-dropdown),
+.calendarInput :global(.p-multiselect) {
+    width: 100%;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-dropdown .p-inputtext),
+.calendarInput :global(.p-multiselect .p-multiselect-label) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    border: none;
+    background: transparent;
+}
+
+.calendarInput :global(.p-dropdown-panel),
+.calendarInput :global(.p-multiselect-panel) {
+    z-index: 1100;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--surface-border);
+    border-radius: 6px;
+    background: white;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.calendarInput :global(.p-dropdown-item),
+.calendarInput :global(.p-multiselect-item) {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-dropdown-item:hover),
+.calendarInput :global(.p-multiselect-item:hover) {
+    background-color: var(--surface-hover, #f8f9fa);
+}
+
+/* ===== BOTONES DE FILTROS ===== */
+.actionsRow {
+    margin-top: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.filterButton,
+.btnFilter,
+.btnExport {
+    min-width: 150px;
+    height: 40px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.filterButtonPrimary,
+.btnFilter:hover,
+.btnExport:hover {
+    background-color: var(--background-color-fifth);
+    color: var(--background-color-secondary);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.filterButtonSecondary {
+    background-color: transparent;
+    border-color: #6c757d;
+    color: #6c757d;
+}
+
+.filterButtonSecondary:hover {
+    background-color: #6c757d;
+    color: white;
+}
+
+.filterButtonDanger {
+    background-color: transparent;
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.filterButtonDanger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.filterButtonSuccess {
+    background-color: transparent;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.filterButtonSuccess:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ===== BÚSQUEDA GLOBAL ===== */
+.searchWrapper {
+    margin-left: auto;
+}
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid var(--background-color-fifth);
+    width: 200px;      
+    transition: border-color .2s;
+    min-height: 40px;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--background-color-fifth);
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+}
+
+/* ===== CONTENEDOR DE TABLA ===== */
+.tableContainer {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+.loadingOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255,255,255,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    gap: 15px;
+}
+
+.loadingOverlay span {
+    font-size: 16px;
+    color: var(--text-color-secondary);
+}
+
+/* ===== ESTADOS DE CASOS ===== */
+.estadoBadge {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--background-color-primary);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.estadoNuevo {
+    background-color: var(--lms_caso_estado_nuevo, #fff3cd);
+    color: #856404;
+}
+
+.estadoEnProceso {
+    background-color: var(--lms_caso_estado_enproceso, #4ec6ff);
+    color: white;
+}
+
+.estadoPendiente {
+    background-color: var(--lms_caso_estado_pendiente, #ff4e4e);
+    color: white;
+}
+
+.estadoEscalado {
+    background-color: var(--lms_caso_estado_escalado, #ffae62);
+    color: white;
+}
+
+.estadoCerrado {
+    background-color: var(--lms_caso_estado_cerrado, #464646);
+    color: #fff;
+}
+
+.estadoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado, #a9ffb4);
+    color: #00600f;
+}
+
+.estadoExpirado {
+    background-color: var(--lms_caso_estado_expirado, #f8d7da);
+    color: #721c24;
+}
+
+.estadoDefault {
+    background-color: #e9ecef;
+    color: #6c757d;
+}
+
+/* ===== MODAL DE DETALLES ===== */
+.caseModal :global(.p-dialog-content) {
+    padding: 20px;
+}
+
+.caseDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.caseDetailRow {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.caseDetailRow strong {
+    color: var(--text-color-secondary);
+}
+
+/* ===== DIALOG DE GUARDAR FILTRO ===== */
+.saveFilterDialog :global(.p-dialog-content) {
+    padding: 20px;
+}
+
+.saveFilterContent {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.filterPreview {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+}
+
+.filterPreview h4 {
+    margin: 0 0 10px 0;
+    color: var(--text-color-secondary);
+    font-size: 14px;
+}
+
+.filterPreviewList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filterPreviewItem {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.filterPreviewItem strong {
+    color: var(--text-color-secondary);
+}
+
+.dialogFooter {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 15px;
+    border-top: 1px solid #dee2e6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .gridFilters {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .savedFiltersRow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filterSelectorGroup {
+        min-width: auto;
+    }
+    
+    .actionsRow {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filterButton,
+    .btnFilter,
+    .btnExport {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .searchWrapper {
+        margin-left: 0;
+        margin-top: 1rem;
+        width: 100%;
+    }
+    
+    .searchInput {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .mainContainer {
+        padding: 10px;
+    }
+    
+    .filterBox {
+        width: 120px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sectionTitle h2 {
+        font-size: 1.5rem;
+    }
+    
+    .filtersContainer,
+    .savedFiltersContainer,
+    .tableContainer {
+        padding: 15px;
+    }
+    
+    .filtersColumn {
+        gap: 15px;
+    }
+    
+    .filterGroup {
+        gap: 6px;
+    }
+    
+    .filterBox {
+        width: 100px;
+        min-height: 30px;
+        font-size: 11px;
+    }
+    
+    .tituloFiltro {
+        margin-left: 4px;
+    }
+    
+    .actionsRow {
+        gap: 0.5rem;
+    }
+}

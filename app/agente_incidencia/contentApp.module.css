@@ -1,0 +1,359 @@
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 30px 0;
+}
+
+.dataTableContainer {
+    width: 95%;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.content .table {
+    width: 80%;
+}
+
+
+.nav {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.contentSection {
+    margin: 20px auto;
+    width: 90%;
+    text-align: justify
+}
+
+.tabButton {
+    padding: 10px 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    outline: none;
+    transition: border-bottom 0.3s, color 0.3s;
+    color: var(--text-color-primary);
+    font-weight: bold;
+}
+
+.activeTab {
+    border-bottom: 3px solid #5ba730;
+    color: var(--text-color-secondary);
+}
+
+.headerFilters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.headerFilters :global(.p-datepicker-trigger) {
+    background-color: #5ba730 !important;
+    color: #fff !important;
+    border-radius: 4px 0 0 4px;
+    padding: 0.75rem;
+}
+
+.headerFilters :global(.p-inputtext[readonly]) {
+    background-color: #fff;
+    border: 1px solid #5ba730 !important;
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+}
+
+.calendar,
+.p-dropdown,
+.p-inputtext {
+    flex: 1 1 150px;
+    min-width: 150px;
+}
+
+.calendarInput :global(.p-inputtext),
+.calendarInput :global(.p-inputtext[readonly]) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-datepicker-trigger) {
+    padding: 0.5rem;
+}
+
+.btnFilter {
+    background-color: #fff;
+    color: #5ba730;
+    border: 1px solid #5ba730;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btnFilter,
+.btnExport {
+    height: 2.5rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+}
+
+.btnExport {
+    background-color: #fff;
+    color: #5ba730;
+    border: 1px solid #5ba730;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* espacio icono-texto */
+}
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid #5ba730;
+    width: 200px;
+    transition: border-color .2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #5ba730;
+    box-shadow: 0 0 0 2px rgba(92, 106, 196, 0.2);
+}
+
+.section-cards {
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.card-wrapper {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.status-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-height: 150px;
+}
+
+
+.section-header {
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ddd;
+}
+
+.section-table {
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.status-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+
+.status-card img,
+.status-card svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.dataTableCustom .p-paginator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 1rem 0;
+}
+
+.dataTableCustom .p-paginator .p-dropdown {
+    min-width: 6rem;
+    height: 2.5rem;
+    border-radius: 4px;
+    position: relative;
+}
+
+.dataTableCustom .p-paginator .p-dropdown .p-dropdown-label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 2rem 0 1rem;
+    text-align: center;
+    line-height: 2.5rem;
+    font-size: 1rem;
+}
+
+.dataTableCustom .p-paginator .p-dropdown .p-dropdown-trigger {
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.dataTableCustom .p-paginator .p-dropdown .p-dropdown-trigger-icon {
+    font-size: 0.75rem;
+}
+
+.dataTableCustom .p-paginator .p-paginator-pages,
+.dataTableCustom .p-paginator .p-paginator-element,
+.dataTableCustom .p-paginator .p-paginator-current {
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dataTableCustom .p-paginator .p-dropdown:not(.p-disabled):hover,
+.dataTableCustom .p-paginator .p-paginator-element:not(.p-disabled):hover {
+    background: #f8f9fa;
+    border-color: #dee2e6;
+}
+
+.dataTableCustom .p-datatable {
+    min-height: 300px;
+}
+
+.dataTableCustom .p-datatable-table {
+    width: 100% !important;
+}
+
+.btnClear {
+    background-color: #fff;
+    color: #5ba730;
+    border: 1px solid #5ba730;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btnClear:hover {
+    background-color: #e9ecef !important;
+}
+
+.estadoBadge {
+    display: inline-block;
+    width: 100% !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--background-color-primary);
+    text-align: center;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    width: 120px;
+    justify-content: center;
+}
+
+.estadoNuevo {
+    background-color: var(--lms_caso_estado_nuevo);
+}
+
+.estadoEnProceso {
+    background-color: var(--lms_caso_estado_enproceso);
+    color: #000;
+    /* Contraste */
+}
+
+.estadoPendiente {
+    background-color: var(--lms_caso_estado_pendiente);
+}
+
+.estadoEscalado {
+    background-color: var(--lms_caso_estado_escalado);
+}
+
+.estadoCerrado {
+    background-color: var(--lms_caso_estado_cerrado);
+}
+
+.estadoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado);
+}
+
+.estadoExpirado {
+    background-color: var(--lms_caso_estado_expirado);
+}
+
+.estadoDefault {
+    background-color: #343a40;
+}
+
+.searchWrapper {
+    margin-left: auto;
+}
+
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid #5ba730;
+    width: 200px;
+    transition: border-color .2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #5ba730;
+    box-shadow: 0 0 0 2px rgba(92,106,196,0.2);
+}
+
+.btnEscalarCaso {
+    background-color: #fff !important;
+    width: 100% !important;
+    color: #5ba730 !important;
+    border: 2px solid #5ba730 !important;
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    margin-top: 0.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}

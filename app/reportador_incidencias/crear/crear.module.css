@@ -1,0 +1,27 @@
+.mainContent {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color-secondary);
+    padding: 50px 5% 50px 5%;
+    margin: 0;
+    gap: 50px;
+}
+
+/* Inputs y Botones */
+
+.button button {
+    color: var(--text-color-secondary);
+    padding: 5px 25px;
+    background-color: transparent;
+    margin: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border: 1px solid var(--text-color-secondary);
+}
+
+.button button:hover {
+    background-color: var(--background-color-primary);
+}

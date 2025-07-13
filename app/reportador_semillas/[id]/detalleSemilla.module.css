@@ -1,0 +1,433 @@
+.sectionDetalle {
+    background-color: #ffffff; /* Fondo blanco general */
+    padding: 20px 30px; /* Espaciado interno */
+    margin: 20px auto;
+    max-width: 1400px;
+    font-size: 14px;
+    color: var(--text-color-primary);
+}
+
+.gridTop {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  
+    gap: 10px;
+    padding: 10px 0;
+    margin-bottom: 15px;
+}
+
+.gridItem {
+    font-weight: bold;
+    color: var(--text-color-secondary);
+}
+
+.label {
+    color: var(--text-color-secondary);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 4px;
+}
+
+.value {
+    display: block;
+    color: var(--text-color-primary);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.sectionItem {
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.sectionItem:last-child {
+    border-bottom: none;
+}
+
+.sectionItem .label {
+    margin-bottom: 0.5rem;
+}
+
+.sectionNotas {
+    margin-top: 20px;
+}
+
+.sectionNotas h3 {
+    color: var(--text-color-secondary);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.textareaNote {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btnAddNote {
+    margin-top: 10px;
+    background-color: var(--text-color-secondary);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btnAddNote:hover {
+    background-color: var(--text-color-secondary);
+}
+
+.icon {
+    vertical-align: middle;
+    margin-right: 5px;
+    color: var(--text-color-secondary);
+}
+
+.historialContainer {
+    margin-top: 10px;
+}
+
+.timelineItem {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.timelineItem:last-child {
+    border-bottom: none;
+}
+
+.timelineMarker {
+    position: absolute;
+    left: -10px;
+    top: 10px;
+    background-color: var(--text-color-secondary);
+    color: white;
+    border-radius: 50%;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timelineContent {
+    margin-top: 5px;
+}
+
+.hiddenNote {
+    background-color: #444;
+    color: white;
+}
+
+.fileUploadButton {
+    all: unset;
+    background-color: var(--background-color-secondary);
+    color: var(--text-color-primary);
+    border: 1px solid var(--border-color-primary);
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.75rem;
+    margin-top: 10px;
+    line-height: 1.2;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    min-width: 200px;
+    position: relative;
+}
+
+.fileUploadSubLabel {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-color-primary);
+    margin-top: 8px; /* espacio con respecto a "Evidencias" */
+}
+
+.p-button .p-button-icon-left{
+    display: none !important;
+}
+
+.fileUploadButton:hover {
+    background-color: var(--background-color-third);
+    border-color: var(--border-color-secondary);
+}
+
+.fileUploadInfo {
+    font-size: 0.8rem;
+    color: var(--text-color-primary);
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+.historialContainer img {
+    max-width: 200px; /* imagen pequeña */
+    height: auto;
+    margin: 8px 0;
+    border: 1px solid var(--border-color-primary);
+    border-radius: 4px;
+    cursor: zoom-in;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.historialContainer img:hover {
+    transform: scale(1.05);
+    border-color: var(--border-color-secondary);
+}
+
+.button {
+    color: var(--text-color-secondary);
+    padding: 5px 25px;
+    background-color: transparent;
+    margin: 15px 0px 15px 0px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border: 1px solid var(--text-color-secondary);
+}
+
+.uploadContainer,
+.selectContainer,
+.checkboxContainer {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 12px;
+}
+
+.uploadContainer {
+    position: relative;
+}
+
+.emptyNotes {
+    text-align: center;
+    padding: 2rem;
+    color: #757575;
+}
+
+.emptyNotes h3 {
+    margin: 0.5rem 0;
+    color: #424242;
+}
+
+.sectionTitle h2{
+    color: var(--text-color-secondary);
+    font-weight: lighter;
+    font-size: 1.2rem;
+}
+
+.sectionTitle h3{
+    color: var(--text-color-secondary);
+    font-weight: lighter;
+    font-size: 1.1rem;
+}
+
+.selectContainer {
+    width: 100%;
+    flex: 2;
+}
+
+.selectContainer .MuiFormControl-root {
+    width: 100%;
+    max-width: 320px; 
+    display: flex;
+    align-items: stretch;
+}
+
+.selectContainer .MuiInputLabel-root {
+    left: 50%;
+    transform: translate(-50%, 9px) scale(1);
+    transform-origin: center;
+}
+
+.selectContainer .MuiInputLabel-shrink {
+    transform: translate(-50%, -9px) scale(0.75);
+}
+
+.selectContainer .MuiOutlinedInput-root {
+    justify-content: center;
+}
+
+@media (max-width: 1024px) {
+    .uploadContainer,
+    .selectContainer,
+    .checkboxContainer {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .rowContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .uploadContainer,
+    .selectContainer,
+    .checkboxContainer {
+        width: 100%;
+        min-width: unset;
+    }
+    
+    .checkboxContainer {
+        order: 3;
+    }
+    
+    .selectContainer .MuiFormControl-root,
+    .checkboxContainer > div {
+        max-width: 100%;
+    }
+}
+
+.selectInput {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid #28a745;
+    border-radius: 6px;
+    height: 3rem; 
+    display: flex;
+    align-items: center;
+}
+
+.selectInput .p-dropdown-label {
+    text-align: center;
+    width: 100%;
+    line-height: 3rem; 
+}
+
+.selectInput .p-dropdown-items {
+    text-align: center;
+}
+
+.selectInput.p-focus {
+    box-shadow: none;
+    border-color: #28a745; 
+}
+
+.editorContainer {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1rem
+}
+
+.rowContainer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 1.5rem 0;
+    width: 100%;
+}
+
+.fileBtn{
+    padding: 0.5rem 1rem;
+    border: 1.5px solid var(--success-color, #28a745);
+    color: var(--success-color, #28a745);
+    font-size: 1rem;
+    background-color: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 150px;
+}
+
+.fileBtn:hover {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+.actionBtns {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 1rem; 
+    margin-top: 1.5rem;
+    flex-wrap: wrap; 
+}
+
+.actionBtn {
+    min-width: 150px;
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    color: var(--text-color-secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+}
+
+.actionBtn{
+    color: var(--text-color-secondary);
+    min-height: 30px;
+    align-items: center; 
+}
+
+.buttonOculta {
+    border: 1px solid white;
+    color: white;
+}
+
+.buttonVisible {
+    border: 1px solid var(--success-color, green);
+    color: var(--success-color, green);
+}
+
+.buttonOculta {
+    border-color: white;
+    color: white;
+}
+
+.timelineItem.hiddenNote .timelineContent {
+    background-color: #00304D; 
+    border-left: 3px solid #09003f; 
+    color: #e0e0e0; 
+}
+
+.timelineItem.hiddenNote .timelineContent strong {
+    color: #ffffff; 
+}
+
+.timelineItem.hiddenNote .timelineContent small {
+    color: #bdbdbd; 
+}
+
+.timelineItem.hiddenNote:hover .timelineContent {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.timelineContent {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid var(--text-color-secondary);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+.timelineContent strong {
+    color: #333;
+}
+
+.timelineContent small {
+    font-size: 0.8rem;
+}
+
+.iconNote {
+    font-size: 1rem !important;
+    vertical-align: middle;
+    margin-right: 5px;
+    color: var(--background-color-fifth);
+}

@@ -1,0 +1,18 @@
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+.sectionTitleP{
+    --text-color-secondary: #5ba730;
+}
+
+.sectionNotes{ 
+    display: flex; 
+    justify-content: center;
+    width: 100%;
+}

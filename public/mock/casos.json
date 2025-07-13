@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "eca_id": 0,
+    "titulo": "Problema con el ingreso al LMS",
+    "fecha": "2025-05-15",
+    "estado": "Nuevos",
+    "usuario": "juan.perez"
+  },
+  {
+    "id": 2,
+    "eca_id": 1,
+    "titulo": "No se carga contenido del curso",
+    "fecha": "2025-05-14",
+    "estado": "En Proceso",
+    "usuario": "laura.mendez"
+  },
+  {
+    "id": 3,
+    "eca_id": 100,
+    "titulo": "Error al generar certificado",
+    "fecha": "2025-05-12",
+    "estado": "Cerrados",
+    "usuario": "david.gomez"
+  },
+  {
+    "id": 4,
+    "eca_id": 101,
+    "titulo": "Error al generar correo",
+    "fecha": "2025-05-12",
+    "estado": "Solucionado",
+    "usuario": "david.gomez"
+  },
+  {
+    "id": 5,
+    "eca_id": 1,
+    "titulo": "No se carga contenido del curso",
+    "fecha": "2025-05-14",
+    "estado": "En Proceso",
+    "usuario": "laura.mendez"
+  }
+]

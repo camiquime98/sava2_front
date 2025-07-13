@@ -1,0 +1,225 @@
+/* components/shared/casesdetails/NoteEditor.module.css */
+
+.editorContainer {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.editorToolbar {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.5rem;
+}
+
+.rowContainer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 1.5rem 0;
+    width: 100%;
+}
+
+.uploadContainer,
+.selectContainer,
+.checkboxContainer {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+}
+
+.uploadContainer {
+    position: relative;
+}
+
+.selectContainer {
+    width: 100%;
+    flex: 2;
+}
+
+.selectContainer .MuiFormControl-root {
+    width: 100%;
+    max-width: 320px;
+    display: flex;
+    align-items: stretch;
+}
+
+.selectContainer .MuiInputLabel-root {
+    left: 50%;
+    transform: translate(-50%, 9px) scale(1);
+    transform-origin: center;
+}
+
+.selectContainer .MuiInputLabel-shrink {
+    transform: translate(-50%, -9px) scale(0.75);
+}
+
+.selectContainer .MuiOutlinedInput-root {
+    justify-content: center;
+}
+
+.checkboxContainer {
+    justify-content: center;
+    padding-bottom: 0;
+}
+
+.checkboxContainer > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 280px;
+}
+
+.fileUpload {
+    width: 100%;
+    max-width: 300px;
+}
+
+.fileBtn {
+    padding: 0.5rem 1rem;
+    border: 1.5px solid var(--success-color, #28a745);
+    color: var(--success-color, #28a745);
+    font-size: 1rem;
+    background-color: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 150px;
+}
+
+.fileBtn:hover {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+.select {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid #28a745;
+    border-radius: 6px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.selectInput {
+    width: 100% !important;
+    text-align: center;
+    border: 1px solid #28a745;
+    border-radius: 6px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.selectInput .p-dropdown-label {
+    text-align: center;
+    width: 100%;
+    line-height: 3rem;
+}
+
+.selectInput .p-dropdown-items {
+    text-align: center;
+}
+
+.selectInput.p-focus {
+    box-shadow: none;
+    border-color: #28a745;
+}
+
+.selectContainer .p-dropdown {
+    width: 100%;
+    max-width: 100%;
+    height: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.checkboxForceVisible :global(.p-checkbox-box.p-highlight) {
+    background-color: #4caf50 !important;
+    border-color: #4caf50 !important;
+    box-shadow: none !important;
+}
+
+.checkboxForceVisible :global(.p-checkbox.p-highlight .p-checkbox-box) {
+    background-color: #4caf50 !important;
+    border-color: #4caf50 !important;
+}
+
+.checkboxForceVisible :global(.p-checkbox:hover:not(.p-highlight) .p-checkbox-box) {
+    border-color: #4caf50 !important;
+}
+
+.checkboxForceVisible :global(.p-checkbox.p-highlight:hover .p-checkbox-box) {
+    background-color: #388e3c !important;
+    border-color: #388e3c !important;
+    box-shadow: none !important;
+}
+
+.checkboxLabel {
+    margin-left: 0.5rem;
+    font-weight: 500;
+    color: var(--text-color-primary);
+}
+
+.actionBtns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.actionBtn {
+    min-width: 150px;
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+    color: var(--text-color-secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 30px;
+}
+
+@media (max-width: 1024px) {
+    .uploadContainer,
+    .selectContainer,
+    .checkboxContainer {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .rowContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .uploadContainer,
+    .selectContainer,
+    .checkboxContainer {
+        width: 100%;
+        min-width: unset;
+    }
+    
+    .checkboxContainer {
+        order: 3;
+    }
+    
+    .selectContainer .MuiFormControl-root,
+    .checkboxContainer > div {
+        max-width: 100%;
+    }
+}

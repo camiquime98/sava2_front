@@ -1,0 +1,18 @@
+/* Estilos genéricos para que el editor luzca como un input normal */
+.ql-toolbar {
+  border: 1px solid #ccc;       /* mismo color que tus inputs */
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;    /* igual que inputs redondeados */
+}
+
+.ql-container {
+  border: 1px solid #ccc;       /* mismo borde */
+  border-radius: 0 0 4px 4px;    /* solo redondea abajo */
+min-height: 150px;
+}
+
+.ql-editor {
+  padding: 0.5rem;               /* gap interno */
+  font-family: inherit;          /* mismo font que el resto */
+  font-size: 14px;
+}

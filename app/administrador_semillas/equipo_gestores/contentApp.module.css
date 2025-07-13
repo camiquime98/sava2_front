@@ -1,0 +1,88 @@
+.content {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 70vh;
+  width: 100%;
+}
+
+.content .table {
+  width: 90%;
+}
+
+.itemData {
+  color: var(--text-color-third);
+  background-color: var(--background-color-fifth);
+  margin: 3px 2px;
+  padding: 5px 11px;
+  border-radius: 4px;
+  font-size: 10px;
+  width: fit-content;
+  display: inline-block;
+}
+
+.btnNewTeam {
+  background-color: var(--background-color-secondary);
+  color: var(--background-color-fifth);
+  border: 1px solid var(--background-color-fifth);
+  padding: 0.2rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600 !important;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.searchInput {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  border: 1px solid var(--background-color-fifth);
+  width: 200px;
+  transition: border-color .2s;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--background-color-fifth);
+  box-shadow: 0 0 0 2px var(--background-color-primary)
+}
+
+.estadoBadge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--background-color-primary);
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.estadoBotonDisponible {
+  background-color: var(--background-color-fifth);
+}
+
+.estadoBotonNoDisponible {
+  background-color: var(--text-color-primary);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.5rem 1rem;
+  background: var(--background-color-seven);
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color-primary);
+  justify-content: space-between;
+  align-items: center;
+}

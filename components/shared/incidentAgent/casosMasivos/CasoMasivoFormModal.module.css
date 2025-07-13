@@ -1,0 +1,442 @@
+/* CasoMasivoFormModal.module.css */
+
+.modal {
+    font-family: inherit;
+}
+
+.modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.modalHeader h3 {
+    margin: 0;
+    color: var(--text-color-fourth);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.closeButton {
+    background: none !important;
+    border: none !important;
+    color: var(--text-color-primary) !important;
+    padding: 0.5rem !important;
+    border-radius: 4px !important;
+    transition: background-color 0.2s !important;
+    width: 40px !important;
+    height: 40px !important;
+}
+
+.closeButton:hover {
+    background-color: var(--background-color-third) !important;
+}
+
+.modalContent {
+    position: relative;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding: 0;
+}
+
+.loadingOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--blocked-content);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    border-radius: 8px;
+}
+
+.loadingOverlay p {
+    margin-top: 1rem;
+    color: var(--text-color-fourth);
+    font-weight: 500;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.label {
+    font-weight: 600;
+    color: var(--text-color-fourth);
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.input,
+.dropdown,
+.textarea {
+    width: 100% !important;
+    border: 1px solid var(--border-color-primary) !important;
+    border-radius: 6px !important;
+    padding: 0.75rem !important;
+    font-size: 0.9rem !important;
+    background-color: var(--background-color-secondary) !important;
+    color: var(--text-color-primary) !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.input:focus,
+.dropdown:focus,
+.textarea:focus {
+    border-color: var(--text-color-secondary) !important;
+    box-shadow: 0 0 0 2px var(--background-color-fourth) !important;
+    outline: none !important;
+}
+
+.input.error,
+.dropdown.error,
+.textarea.error {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.2) !important;
+}
+
+.textarea {
+    resize: vertical !important;
+    min-height: 120px !important;
+    font-family: inherit !important;
+    line-height: 1.5 !important;
+}
+
+.charCounter {
+    font-size: 0.8rem;
+    color: var(--text-color-primary);
+    text-align: right;
+    margin-top: 0.25rem;
+}
+
+.errorMessage {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0.25rem 0 0 0 !important;
+}
+
+.errorMessage .p-message-wrapper {
+    background-color: rgba(220, 53, 69, 0.1) !important;
+    border: 1px solid #dc3545 !important;
+    border-radius: 4px !important;
+    padding: 0.5rem !important;
+}
+
+.errorMessage .p-message-text {
+    color: #dc3545 !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+}
+
+/* Estilos para FileUpload */
+.fileUpload {
+    border: 2px dashed var(--border-color-primary) !important;
+    border-radius: 8px !important;
+    background-color: var(--background-color-seventh) !important;
+    transition: border-color 0.2s !important;
+}
+
+.fileUpload:hover {
+    border-color: var(--text-color-secondary) !important;
+}
+
+.emptyUpload {
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-color-primary);
+}
+
+.uploadIcon {
+    font-size: 3rem !important;
+    color: var(--text-color-primary);
+    margin-bottom: 1rem;
+    opacity: 0.6;
+}
+
+.emptyUpload p {
+    margin: 0 0 0.5rem 0;
+    font-weight: 500;
+    color: var(--text-color-fourth);
+}
+
+.emptyUpload small {
+    display: block;
+    margin: 0.25rem 0;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.uploadButton {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--text-color-third) !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 500 !important;
+    transition: background-color 0.2s !important;
+}
+
+.uploadButton:hover {
+    background-color: var(--background-color-six) !important;
+}
+
+.fileItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--border-color-primary);
+    border-radius: 6px;
+    margin: 0.5rem 0;
+}
+
+.fileInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+}
+
+.fileName {
+    font-weight: 500;
+    color: var(--text-color-fourth);
+    font-size: 0.9rem;
+}
+
+.fileSize {
+    font-size: 0.8rem;
+    color: var(--text-color-primary);
+}
+
+.removeFileBtn {
+    background-color: #dc3545 !important;
+    color: var(--text-color-third) !important;
+    border: none !important;
+    border-radius: 4px !important;
+    padding: 0.5rem !important;
+    width: 32px !important;
+    height: 32px !important;
+    transition: background-color 0.2s !important;
+}
+
+.removeFileBtn:hover {
+    background-color: #c82333 !important;
+}
+
+.modalFooter {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding: 0;
+    margin: 0;
+}
+
+.cancelButton {
+    background-color: var(--background-color-secondary) !important;
+    color: var(--text-color-primary) !important;
+    border: 1px solid var(--border-color-primary) !important;
+    border-radius: 6px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 500 !important;
+    transition: all 0.2s !important;
+}
+
+.cancelButton:hover {
+    background-color: var(--background-color-third) !important;
+    transform: translateY(-1px) !important;
+}
+
+.submitButton {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--text-color-third) !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 500 !important;
+    transition: all 0.2s !important;
+}
+
+.submitButton:hover {
+    background-color: var(--background-color-six) !important;
+    transform: translateY(-1px) !important;
+}
+
+.submitButton:disabled,
+.cancelButton:disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+.submitButton:disabled:hover,
+.cancelButton:disabled:hover {
+    transform: none !important;
+}
+
+/* Estilos globales para PrimeReact dentro del modal */
+.modal :global(.p-dialog-header) {
+    background-color: var(--background-color-secondary);
+    border-bottom: 1px solid var(--border-color-primary);
+    padding: 1.5rem;
+    border-radius: 8px 8px 0 0;
+}
+
+.modal :global(.p-dialog-content) {
+    background-color: var(--background-color-secondary);
+    padding: 1.5rem;
+    border-radius: 0;
+}
+
+.modal :global(.p-dialog-footer) {
+    background-color: var(--background-color-secondary);
+    border-top: 1px solid var(--border-color-primary);
+    padding: 1.5rem;
+    border-radius: 0 0 8px 8px;
+}
+
+.modal :global(.p-dropdown-panel) {
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--border-color-primary);
+    box-shadow: 0 4px 12px var(--shadow-color-secondary);
+}
+
+.modal :global(.p-dropdown-item) {
+    color: var(--text-color-primary);
+    padding: 0.75rem;
+}
+
+.modal :global(.p-dropdown-item:hover) {
+    background-color: var(--background-color-fourth);
+    color: var(--text-color-secondary);
+}
+
+.modal :global(.p-dropdown-item.p-highlight) {
+    background-color: var(--background-color-fifth);
+    color: var(--text-color-third);
+}
+
+.modal :global(.p-fileupload-content) {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 1rem !important;
+}
+
+.modal :global(.p-fileupload-buttonbar) {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 0 1rem 0 !important;
+}
+
+.modal :global(.p-fileupload-empty) {
+    border: none !important;
+    background-color: transparent !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .modal {
+        width: 95vw !important;
+        margin: 1rem !important;
+    }
+    
+    .modalHeader h3 {
+        font-size: 1.1rem;
+    }
+    
+    .form {
+        gap: 1.25rem;
+    }
+    
+    .input,
+    .dropdown,
+    .textarea {
+        padding: 0.625rem !important;
+        font-size: 0.875rem !important;
+    }
+    
+    .textarea {
+        min-height: 100px !important;
+    }
+    
+    .emptyUpload {
+        padding: 1.5rem;
+    }
+    
+    .uploadIcon {
+        font-size: 2.5rem !important;
+    }
+    
+    .modalFooter {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .cancelButton,
+    .submitButton {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .modal :global(.p-dialog-header),
+    .modal :global(.p-dialog-content),
+    .modal :global(.p-dialog-footer) {
+        padding: 1rem;
+    }
+    
+    .modalHeader h3 {
+        font-size: 1rem;
+    }
+    
+    .label {
+        font-size: 0.85rem;
+    }
+    
+    .input,
+    .dropdown,
+    .textarea {
+        padding: 0.5rem !important;
+        font-size: 0.85rem !important;
+    }
+    
+    .emptyUpload {
+        padding: 1rem;
+    }
+    
+    .emptyUpload p {
+        font-size: 0.9rem;
+    }
+    
+    .emptyUpload small {
+        font-size: 0.75rem;
+    }
+    
+    .fileItem {
+        padding: 0.5rem;
+    }
+    
+    .fileName {
+        font-size: 0.85rem;
+    }
+    
+    .fileSize {
+        font-size: 0.75rem;
+    }
+}

@@ -1,0 +1,531 @@
+:root {
+    --background-color-primary: #ecf0f4;
+    --background-color-secondary: #ffffff;
+    --background-color-third: #e8ecf5;
+    --background-color-fourth: #5ca73026;
+    --background-color-fifth: #5ba730;
+    --background-color-six: #30AD05;
+    --background-color-seven: #f9fafb;
+    --text-color-primary: #76809a;
+    --text-color-secondary: #5ba730;
+    --text-color-third: #ffffff;
+    --text-color-fourth: #043249;
+    --text-color-fifth: #e8ecf5;
+    --border-color-primary: #cfd4de;
+    --border-color-secondary: #74809cbb;
+    --border-color-third: #ecf0f4;
+    --shadow-color-primary: #e7ecf6;
+    --shadow-color-secondary: #74809c42;
+    --scroll-bar-color: #cfd4de;
+    --blocked-content: #ffffffb3;
+    --header-color: #30AD05;
+    --lms_caso_estado_nuevo: #007831;
+    --lms_caso_estado_pendiente: #002f4d;
+    --lms_caso_estado_escalado: #702779;
+    --lms_caso_estado_solucionado: #39a900;
+    --lms_caso_estado_enproceso: #fbc210;
+    --lms_caso_estado_cerrado: #818284;
+    --lms_caso_estado_expirado: #818284;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+*::selection {
+    background-color: var(--background-color-fifth);
+    color: var(--text-color-third);
+    font-family: 'Poppins', sans-serif !important;
+}
+
+body {
+    background-color: var(--background-color-primary);
+    color: var(--text-color-primary);
+}
+
+
+a {
+    text-decoration: none;
+    color: var(--text-color-primary);
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+svg {
+    user-select: none;
+    pointer-events: none;
+}
+
+.App {
+    display: flex;
+    align-items: stretch;
+    min-height: 100vh;
+}
+
+.main {
+    flex-grow: 1;
+    overflow-x: hidden;
+    position: relative;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+.main::-webkit-scrollbar {
+    width: 5px;
+}
+
+.main::-webkit-scrollbar-thumb {
+    background: var(--scroll-bar-color);
+    border-radius: 10px;
+}
+
+footer.main-footer {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 8px;
+    color: var(--text-color-secondary);
+    background-color: var(--background-color-secondary);
+}
+
+footer.main-footer p {
+    margin: 10px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.container {
+    margin: 50px 40px;
+    padding: 20px;
+    background-color: var(--background-color-secondary);
+    border-radius: 15px;
+    min-height: 40vh;
+    box-shadow: 4px 4px 13px var(--shadow-color-secondary);
+}
+
+.container-public {
+    margin: 20px;
+    padding: 20px;
+    background-color: var(--background-color-secondary);
+    border-radius: 20px;
+    min-height: 95vh;
+    box-shadow: 4px 4px 13px var(--shadow-color-secondary);
+}
+
+.content-public {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+input:active,
+textarea:active,
+select:active,
+input:hover,
+textarea:hover,
+select:hover {
+    outline: none;
+    box-shadow: none;
+    border-color: initial;
+}
+
+
+/* responsive tablets */
+@media screen and (max-width: 1380px) {
+    .App {
+        flex-direction: column;
+    }
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 768px) {
+    .container {
+        margin: 10px;
+        border-radius: 10px;
+        box-shadow: none;
+    }
+}
+
+.p-stepper .p-stepper-header.p-highlight .p-stepper-number {
+    background: #ffffff;
+    color: var(--background-color-fifth);
+}
+
+.p-stepper .p-stepper-header:has(~ .p-highlight) .p-stepper-separator {
+    background-color: var(--background-color-fifth);
+}
+
+input.p-dropdown-filter.p-inputtext.p-component {
+    height: 2.4rem !important;
+    position: absolute;
+    top: -40px;
+    box-shadow: 0 0 0 0.2rem #d4dafc;
+    border: none
+}
+
+svg.p-dropdown-filter-icon {
+    top: -28px;
+}
+
+/* Quitar ícono "+" del botón de subir archivos en PrimeReact */
+.p-fileupload-choose [data-pc-section="chooseicon"] {
+    display: none !important;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: var(--background-color-primary);
+    border-color: var(--background-color-primary);
+    color: var(--background-color-fifth);
+    min-width: 2rem;
+    height: 2rem;
+}
+
+.swal2-styled.swal2-confirm {
+    background-color: var(--background-color-fifth) !important;
+    background-color: var(--background-color-fifth) !important;
+}
+
+.swal2-title {
+    color: var(--text-color-primary) !important;
+    font-size: 1.775em !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.swal2-html-container {
+    color: var(--text-color-primary) !important;
+    font-size: 1em !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+
+/* Primereact Styles */
+
+.p-button {
+    outline: 0 none;
+    outline-offset: 0;
+    border-color: 1px solid var(--background-color-fifth);
+}
+
+.p-dropdown:not(.p-disabled):hover {
+    border-color: var(--border-color-secondary) !important;
+}
+
+.p-dropdown:not(.p-disabled).p-focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0rem #879b7b !important;
+    border-color: var(--background-color-six) !important;
+}
+
+.p-calendar:not(.p-calendar-disabled).p-focus>.p-inputtext {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.0rem var(--background-color-fifth) !important;
+    border-color: var(--background-color-six) !important;
+}
+
+.p-inputtext {
+    color: #76809a !important;
+    font-size: 0.7 !important;
+}
+
+
+.p-fileupload-choose [data-pc-section="chooseicon"] {
+    display: none !important;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: var(--background-color-primary);
+    border-color: var(--background-color-primary);
+    color: var(--background-color-fifth);
+    min-width: 2rem;
+    height: 2rem;
+}
+
+.p-datepicker:not(.p-disabled) .p-yearpicker .p-yearpicker-year:not(.p-disabled):focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem #aa810e;
+}
+
+.p-dropdown-label {
+    display: block;
+    justify-content: center;
+    white-space: nowrap;
+    align-content: center;
+    overflow: hidden;
+    flex: 1 1 auto;
+    width: 1%;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.p-paginator .p-dropdown {
+    margin-left: 0.5rem;
+    height: 2rem;
+}
+
+.p-button:focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.1rem rgba(112, 218, 130, 0.2) !important;
+}
+
+    
+.p-multiselect {
+    background: #ffffff;
+    border: 1px solid var(--border-color-primary);
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    border-radius: 4px;
+}
+
+.p-multiselect:not(.p-disabled):hover {
+    border-color: var(--border-color-secondary) !important;
+}
+
+.p-multiselect:not(.p-disabled).p-focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem rgba(91, 167, 48, 0.2) !important;
+    border-color: var(--background-color-six) !important;
+}
+
+.p-multiselect .p-multiselect-label {
+    padding: 0.5rem 0.75rem;
+    color: var(--text-color-primary);
+    background: transparent;
+    border: 0 none;
+    outline: 0 none;
+    font-size: 0.875rem;
+}
+
+.p-multiselect .p-multiselect-label.p-placeholder {
+    color: #6c757d;
+}
+
+.p-multiselect .p-multiselect-trigger {
+    background: transparent;
+    color: #6c757d;
+    width: 2.5rem;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+/* Panel del MultiSelect */
+.p-multiselect-panel {
+    background: #ffffff;
+    color: #495057;
+    border: 1px solid var(--border-color-primary);
+    border-radius: 4px;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+    z-index: 1100 !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.p-multiselect-header {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--border-color-primary);
+    color: #495057;
+    background: #f8f9fa;
+    margin: 0;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+}
+
+.p-multiselect-filter-container {
+    position: relative;
+    display: inline-flex;
+    width: 100%;
+}
+
+.p-multiselect-filter {
+    width: 100%;
+    padding-right: 1.75rem;
+    padding: 0.5rem 0.75rem;
+    color: #495057;
+    background: #ffffff;
+    border: 1px solid var(--border-color-primary);
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    outline: 0 none;
+}
+
+.p-multiselect-filter:enabled:focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem rgba(91, 167, 48, 0.2);
+    border-color: var(--background-color-six);
+}
+
+.p-multiselect-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    color: #6c757d;
+    border: 0 none;
+    background: transparent;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+    margin-left: 0.5rem;
+    cursor: pointer;
+}
+
+.p-multiselect-close:enabled:hover {
+    color: #495057;
+    border-color: transparent;
+    background: #e9ecef;
+}
+
+/* Items del MultiSelect */
+.p-multiselect-items {
+    padding: 0;
+    list-style-type: none;
+    margin: 0;
+}
+
+.p-multiselect-item {
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    padding: 0.5rem 0.75rem;
+    border: 0 none;
+    color: #495057;
+    background: transparent;
+    transition: background-color 0.2s;
+    border-radius: 0;
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.p-multiselect-item:hover {
+    color: #495057;
+    background: #e9ecef;
+}
+
+.p-multiselect-item.p-highlight {
+    color: var(--background-color-fifth);
+    background: rgba(91, 167, 48, 0.1);
+}
+
+.p-multiselect-item:focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: inset 0 0 0 0.15rem rgba(91, 167, 48, 0.2);
+}
+
+/* Checkbox dentro del MultiSelect */
+.p-multiselect-item .p-checkbox {
+    margin-right: 0.5rem;
+}
+
+.p-checkbox {
+    display: inline-flex;
+    cursor: pointer;
+    user-select: none;
+    vertical-align: bottom;
+    position: relative;
+}
+
+.p-checkbox .p-checkbox-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--border-color-primary);
+    background: #ffffff;
+    width: 1.25rem;
+    height: 1.25rem;
+    color: #495057;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.p-checkbox:not(.p-checkbox-disabled) .p-checkbox-box:hover {
+    border-color: var(--background-color-sixth);
+}
+
+.p-checkbox:not(.p-checkbox-disabled) .p-checkbox-box.p-focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem rgba(91, 167, 48, 0.2);
+    border-color: var(--background-color-six);
+}
+
+.p-checkbox.p-checkbox-checked .p-checkbox-box {
+    background: var(--background-color-fifth);
+    border-color: var(--background-color-fifth);
+    color: #ffffff;
+}
+
+.p-checkbox .p-checkbox-icon {
+    transition-duration: 0.2s;
+    color: #ffffff;
+    font-size: 0.875rem;
+}
+
+/* Tokens (elementos seleccionados) en el MultiSelect */
+.p-multiselect .p-multiselect-token {
+    padding: 0.25rem 0.75rem;
+    margin-right: 0.5rem;
+    background: var(--background-color-fifth);
+    color: #ffffff;
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+}
+
+.p-multiselect .p-multiselect-token .p-multiselect-token-icon {
+    margin-left: 0.5rem;
+    cursor: pointer;
+}
+
+.p-multiselect .p-multiselect-token-label {
+    padding: 0;
+    background: transparent;
+    color: #ffffff;
+    border: 0 none;
+    outline: 0 none;
+    font-size: 0.875rem;
+}
+
+/* Asegurar que el panel aparezca por encima de otros elementos */
+.p-multiselect-panel {
+    z-index: 1100 !important;
+    position: absolute !important;
+}
+
+/* Evitar overflow en contenedores padre */
+.p-multiselect {
+    position: relative;
+}
+
+/* Fix para asegurar que el dropdown trigger funcione correctamente */
+.p-multiselect .p-multiselect-trigger:enabled:hover {
+    color: #495057;
+    border-color: transparent;
+    background: #e9ecef;
+}
+

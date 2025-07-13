@@ -1,0 +1,44 @@
+.container {
+  padding: 1rem;
+}
+
+.mainCard {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.tabView .p-tabview-nav {
+  background: #f8f9fa;
+  border: none;
+  border-radius: 8px 8px 0 0;
+}
+
+.tabView .p-tabview-nav li .p-tabview-nav-link {
+  border: none;
+  background: transparent;
+  color: #6c757d;
+  font-weight: 500;
+  padding: 1rem 1.5rem;
+  margin-right: 0.5rem;
+  border-radius: 6px 6px 0 0;
+  transition: all 0.3s ease;
+}
+
+.tabView .p-tabview-nav li:not(.p-highlight) .p-tabview-nav-link:hover {
+  background: #e9ecef;
+  color: #495057;
+}
+
+.tabView .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  background: #ffffff;
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tabView .p-tabview-panels {
+  background: #ffffff;
+  border: none;
+  padding: 2rem;
+  border-radius: 0 0 8px 8px;
+}
+

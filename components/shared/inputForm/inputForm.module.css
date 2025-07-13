@@ -1,0 +1,149 @@
+.inputForm{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    margin: 20px 15px 15px 15px;
+    position: relative;
+}
+
+.inputForm label{
+    font-weight: lighter;
+    font-size: 14px;
+    margin-bottom: 5px;
+    padding: 0 5px;
+}
+
+.inputForm .customedInput{
+    width: 100%;
+    padding: 5px 10px;
+    font-size: 12px;
+    min-height: 35px;
+    color: var(--text-color-primary);
+    border: 1px solid var(--border-color-primary);
+}
+
+.inputForm .customedInputButton{
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    border: none;
+    color: var(--text-color-primary);
+}
+
+.inputForm .customedInputButton {
+    background-color: transparent;
+}
+
+.inputForm textarea{
+    max-width: 100%;
+}
+
+.inputForm span,
+.inputForm .customedInput div:nth-child(2){
+    font-size: 12px;
+    color: var(--text-color-primary);
+    padding: 5px;
+}
+
+.inputFileLabel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 35px;
+    background-color: var(--bg-color-primary);
+    border: 1px solid var(--border-color-primary);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.inputFileLabel:hover{
+    background-color: var(--background-color-fifth);
+    color: var(--text-color-third);
+    border-color: var(--text-color-third);
+}
+
+.inputFile{
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+/* START estilos para la componente nueva inputFormSoporte.jsx que usa helper */
+.input-form-soporte {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.input-form-soporte label {
+    display: inline-block;
+}
+.selected-file-content {
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    box-shadow: rgba(0, 0, 0, 0.085) 0px 0px 0px 1px;
+    /* box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px; */
+}
+.selected-file-content span {
+    display: inline-block;
+    margin-left: 1rem;
+}
+.selected-file-content button {
+    display: inline-block;
+    margin-left: 1rem;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #333;
+}
+/* END */
+
+/* responsive tablets */
+@media screen and (max-width: 1380px) and (min-width: 750px){
+    .inputForm{
+        width: 30%;
+        min-width: 250px;
+        margin: 10px;
+    }
+}
+
+
+/* responsive mobile */
+@media screen and (max-width: 750px){
+    .inputForm{
+        width: 100%;
+        margin: 10px auto;
+    }
+}
+/* Añadir estos estilos a tu archivo inputForm.module.css */
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.inputLabel {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.requiredMark {
+  color: #d32f2f;
+  margin-left: 2px;
+}
+
+.fileInputWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}

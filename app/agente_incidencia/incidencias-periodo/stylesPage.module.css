@@ -1,0 +1,491 @@
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 30px 0;
+}
+
+.content .table {
+    width: 80%;
+}
+
+/* ===== CONTENEDOR DE FILTROS ===== */
+.filtersContainer {
+    padding: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border-color-primary);
+}
+
+.gridFilters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.actionsRow {
+    margin-top: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* ===== CAJA DE FILTROS ===== */
+.filterBox {
+    display: flex;
+    width: 130px;
+    min-height: 35px;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--background-color-primary);
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    padding-left: 10px;
+    color: var(--text-color-primary);
+    font-size: 14px;
+}
+
+.tituloFiltro {
+    margin-left: 8px;
+}
+
+/* ===== COMPONENTES DE FILTROS ===== */
+.calendar, 
+.calendarInput {
+    flex: 1 1 150px; 
+    min-width: 150px;
+}
+
+.calendarInputDate {
+    border: 1px solid var(--border-color-primary);
+}
+
+.calendarInput :global(.p-inputtext),
+.calendarInput :global(.p-inputtext[readonly]) {
+    padding: 0.5rem;       
+    font-size: 0.875rem; 
+}
+
+.calendarInput :global(.p-datepicker-trigger) {
+    padding: 0.5rem;
+}
+
+/* ===== DROPDOWN STYLES ===== */
+.calendarInput :global(.p-dropdown) {
+    width: 100%;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-dropdown .p-inputtext) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    border: none;
+    background: transparent;
+}
+
+.calendarInput :global(.p-dropdown-trigger) {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+}
+
+.calendarInput :global(.p-dropdown-panel) {
+    z-index: 1100 !important;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--surface-border);
+    border-radius: 6px;
+    background: white;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.calendarInput :global(.p-dropdown-item) {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-dropdown-item:hover) {
+    background-color: var(--surface-hover, #f8f9fa);
+}
+
+.calendarInput :global(.p-dropdown-item.p-highlight) {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ===== MULTISELECT STYLES ESPECÍFICOS ===== */
+.multiSelect {
+    width: 100%;
+    flex: 1 1 150px; 
+    min-width: 150px;
+}
+
+.multiSelect :global(.p-multiselect) {
+    width: 100%;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.multiSelect :global(.p-multiselect .p-multiselect-label) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    border: none;
+    background: transparent;
+}
+
+.multiSelect :global(.p-multiselect-trigger) {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+    width: 2rem;
+}
+
+.multiSelect :global(.p-multiselect-panel) {
+    z-index: 1100 !important;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--surface-border);
+    border-radius: 6px;
+    background: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+}
+
+.multiSelect :global(.p-multiselect-header) {
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--surface-border);
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.multiSelect :global(.p-multiselect-filter-container) {
+    position: relative;
+    display: inline-flex;
+    width: 100%;
+}
+
+.multiSelect :global(.p-multiselect-filter) {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--surface-border);
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+.multiSelect :global(.p-multiselect-items) {
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.multiSelect :global(.p-multiselect-item) {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    border: none;
+    width: 100%;
+    text-align: left;
+}
+
+.multiSelect :global(.p-multiselect-item:hover) {
+    background-color: var(--surface-hover, #f8f9fa) !important;
+}
+
+.multiSelect :global(.p-multiselect-item.p-highlight) {
+    background-color: rgba(var(--primary-color-rgb, 40, 167, 69), 0.1) !important;
+    color: var(--primary-color, #28a745);
+}
+
+.multiSelect :global(.p-checkbox) {
+    margin-right: 0.5rem;
+    position: relative;
+}
+
+.multiSelect :global(.p-checkbox .p-checkbox-box) {
+    width: 1rem;
+    height: 1rem;
+    border: 1px solid var(--surface-border);
+    border-radius: 3px;
+    background: white;
+    transition: all 0.2s;
+}
+
+.multiSelect :global(.p-checkbox.p-checkbox-checked .p-checkbox-box) {
+    background: var(--primary-color, #28a745);
+    border-color: var(--primary-color, #28a745);
+}
+
+.multiSelect :global(.p-checkbox .p-checkbox-icon) {
+    color: white;
+    font-size: 0.75rem;
+}
+
+.multiSelect :global(.p-multiselect-close) {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.multiSelect :global(.p-multiselect-close:hover) {
+    background-color: var(--surface-hover, #f8f9fa);
+}
+
+/* ===== INPUTS DE BÚSQUEDA ===== */
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid var(--background-color-fifth);
+    width: 200px;      
+    transition: border-color .2s;
+}
+
+.searchInputFilter {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 0 4px 4px 0;
+    width: 100%;      
+    transition: border-color .2s;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    min-height: 35px;
+}
+
+.searchInput:focus,
+.searchInputFilter:focus {
+    outline: none;
+    border-color: var(--background-color-fifth);
+    box-shadow: 0 0 0 2px var(--background-color-primary);
+}
+
+.searchWrapper {
+    margin-left: auto;
+}
+
+/* ===== BOTONES (como en el ejemplo) ===== */
+.btnFilter {
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btnExport {
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btnFilter:hover,
+.btnExport:hover {
+    background-color: var(--background-color-fifth);
+    color: var(--background-color-secondary);
+}
+
+/* ===== ESTADOS DE CASOS ===== */
+.estadoBadge {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--background-color-primary);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.estadoNuevo {
+    background-color: var(--lms_caso_estado_nuevo);
+}
+
+.estadoEnProceso {
+    background-color: var(--lms_caso_estado_enproceso);
+}
+
+.estadoPendiente {
+    background-color: var(--lms_caso_estado_pendiente);
+}
+
+.estadoEscalado {
+    background-color: var(--lms_caso_estado_escalado);
+}
+
+.estadoCerrado {
+    background-color: var(--lms_caso_estado_cerrado);
+}
+
+.estadoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado);
+}
+
+.estadoExpirado {
+    background-color: var(--lms_caso_estado_expirado);
+}
+
+.estadoDefault {
+    background-color: var(--lms_caso_estado_cerrado);
+}
+
+/* ===== PERSONALIZACIÓN DE DATEPICKER ===== */
+.filtersContainer :global(.p-datepicker-trigger) {
+    background-color: var(--background-color-fifth) !important;
+    color: var(--background-color-secondary) !important;
+    border-radius: 4px 0 0 4px;
+    padding: 0.75rem;
+}
+
+.filtersContainer :global(.p-inputtext[readonly]) {
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--background-color-fifth) !important;
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .gridFilters {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .actionsRow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .searchWrapper {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    
+    .searchInput {
+        width: 100%;
+    }
+    
+    .filterBox {
+        width: 120px;
+        font-size: 12px;
+    }
+    
+    .content {
+        padding: 15px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .filtersContainer {
+        padding: 15px;
+    }
+    
+    .gridFilters {
+        gap: 0.75rem;
+    }
+    
+    .filterBox {
+        width: 100px;
+        min-height: 30px;
+        font-size: 11px;
+    }
+    
+    .tituloFiltro {
+        margin-left: 4px;
+    }
+}
+
+/* ===== FIXES ADICIONALES PARA MULTISELECT ===== */
+.multiSelect :global(.p-multiselect-token) {
+    background: var(--primary-color, #28a745);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    margin: 0.125rem;
+    border-radius: 3px;
+    font-size: 0.75rem;
+}
+
+.multiSelect :global(.p-multiselect-token-icon) {
+    margin-left: 0.5rem;
+    cursor: pointer;
+}
+
+.multiSelect :global(.p-multiselect-label-container) {
+    overflow: hidden;
+}
+
+/* Fix para evitar que se corte el panel */
+.multiSelect :global(.p-multiselect-panel) {
+    min-width: 100%;
+    width: auto !important;
+}
+
+/* Fix para el overlay del multiselect */
+.multiSelect :global(.p-component-overlay) {
+    z-index: 1099 !important;
+}
+
+.centroDropdown {
+    max-width: 300px !important;
+    min-width: 200px;
+}
+.centroDropdownPanel {
+    max-width: 320px !important;
+    min-width: 200px;
+    z-index: 9999 !important;
+}
+
+.centroDropdown {
+    max-width: 320px !important;
+    min-width: 220px;
+}
+
+/* Limita el ancho del panel desplegable */
+.p-dropdown-panel.centroDropdownPanel {
+    max-width: 340px !important;
+    min-width: 220px;
+}
+
+/* Trunca el texto de las opciones */
+.p-dropdown-item {
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

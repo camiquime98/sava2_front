@@ -1,0 +1,361 @@
+/* ===== CONTENEDOR DE FILTROS ===== */
+.filtersContainer {
+    padding: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border-color-primary);
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.gridFilters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.actionsRow {
+    margin-top: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+/* ===== CAJA DE FILTROS ===== */
+.filterBox {
+    display: flex;
+    width: 130px;
+    min-height: 35px;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--background-color-primary);
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    padding-left: 10px;
+    color: var(--text-color-primary);
+    font-size: 14px;
+}
+
+.tituloFiltro {
+    margin-left: 8px;
+    font-weight: 500;
+}
+
+/* ===== INPUTS Y CONTROLES ===== */
+.searchInputFilter {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 0 4px 4px 0;
+    width: 100%;
+    transition: border-color .2s;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    min-height: 35px;
+}
+
+.searchInputFilter:focus {
+    outline: none;
+    border-color: var(--background-color-fifth);
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+}
+
+/* ===== CALENDAR STYLES ===== */
+.calendar, 
+.calendarInput {
+    flex: 1 1 150px; 
+    min-width: 150px;
+    width: 100%;
+}
+
+.calendarInputDate {
+    border: 1px solid var(--border-color-primary);
+}
+
+.calendarInput :global(.p-inputtext),
+.calendarInput :global(.p-inputtext[readonly]) {
+    padding: 0.5rem;       
+    font-size: 0.875rem;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-datepicker-trigger) {
+    padding: 0.5rem;
+    background-color: var(--background-color-fifth) !important;
+    color: var(--background-color-secondary) !important;
+    border-radius: 4px 0 0 4px;
+}
+
+/* ===== DROPDOWN STYLES ===== */
+.calendarInput :global(.p-dropdown) {
+    width: 100%;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-dropdown .p-inputtext) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    border: none;
+    background: transparent;
+}
+
+.calendarInput :global(.p-dropdown-trigger) {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+}
+
+.calendarInput :global(.p-dropdown-panel) {
+    z-index: 1100;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--surface-border);
+    border-radius: 6px;
+    background: white;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.calendarInput :global(.p-dropdown-item) {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-dropdown-item:hover) {
+    background-color: var(--surface-hover, #f8f9fa);
+}
+
+.calendarInput :global(.p-dropdown-item.p-highlight) {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ===== MULTISELECT STYLES ===== */
+.calendarInput :global(.p-multiselect) {
+    width: 100%;
+    border: 1px solid var(--border-color-primary);
+    border-left: none;
+    border-radius: 0 4px 4px 0;
+    min-height: 35px;
+}
+
+.calendarInput :global(.p-multiselect .p-multiselect-label) {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-multiselect-trigger) {
+    padding: 0.5rem;
+}
+
+.calendarInput :global(.p-multiselect-panel) {
+    z-index: 1100;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--surface-border);
+    border-radius: 6px;
+    background: white;
+}
+
+.calendarInput :global(.p-multiselect-header) {
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--surface-border);
+    background: #f8f9fa;
+}
+
+.calendarInput :global(.p-multiselect-filter-container) {
+    margin: 0;
+}
+
+.calendarInput :global(.p-multiselect-filter) {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--surface-border);
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+.calendarInput :global(.p-multiselect-item) {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+}
+
+.calendarInput :global(.p-multiselect-item:hover) {
+    background-color: var(--surface-hover, #f8f9fa);
+}
+
+.calendarInput :global(.p-multiselect-item.p-highlight) {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.calendarInput :global(.p-checkbox) {
+    margin-right: 0.5rem;
+}
+
+.calendarInput :global(.p-multiselect-close) {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-left: auto;
+}
+
+/* ===== BOTONES ===== */
+.btnFilter {
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btnExport {
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btnFilter:hover,
+.btnExport:hover {
+    background-color: var(--background-color-fifth);
+    color: var(--background-color-secondary);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btnFilter:disabled,
+.btnExport:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ===== BÚSQUEDA GLOBAL ===== */
+.searchWrapper {
+    margin-left: auto;
+}
+
+.searchInput {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid var(--background-color-fifth);
+    width: 200px;      
+    transition: border-color .2s;
+    min-height: 40px;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: var(--background-color-fifth);
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .gridFilters {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .actionsRow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .searchWrapper {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    
+    .searchInput {
+        width: 100%;
+    }
+    
+    .filterBox {
+        width: 120px;
+        font-size: 12px;
+    }
+    
+    .btnFilter,
+    .btnExport {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .filtersContainer {
+        padding: 15px;
+    }
+    
+    .gridFilters {
+        gap: 0.75rem;
+    }
+    
+    .filterBox {
+        width: 100px;
+        min-height: 30px;
+        font-size: 11px;
+    }
+    
+    .tituloFiltro {
+        margin-left: 4px;
+    }
+    
+    .actionsRow {
+        gap: 0.5rem;
+    }
+}
+.centroDropdown {
+    max-width: 320px !important;
+    min-width: 220px;
+}
+
+/* Limita el ancho del panel desplegable */
+.p-dropdown-panel.centroDropdownPanel {
+    max-width: 340px !important;
+    min-width: 220px;
+}
+
+/* Trunca el texto de las opciones */
+.p-dropdown-item {
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

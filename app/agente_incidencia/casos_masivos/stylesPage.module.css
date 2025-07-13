@@ -1,0 +1,351 @@
+/* stylesPage.module.css */
+
+.pageContainer {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.contentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--background-color-secondary);
+    border-radius: 8px;
+    
+    overflow: hidden;
+}
+
+.headerSection {
+    background: linear-gradient(135deg, var(--header-color), var(--background-color-fifth));
+    color: var(--text-color-third);
+    padding: 2rem;
+}
+
+.headerTitle {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.headerSubtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+.actionsBar {
+    background-color: var(--background-color-seven);
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--border-color-primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.leftActions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.rightActions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.actionButton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-color-primary);
+    background-color: var(--background-color-secondary);
+    color: var(--text-color-primary);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.actionButton:hover {
+    background-color: var(--background-color-third);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px var(--shadow-color-secondary);
+}
+
+.actionButton.primary {
+    background-color: var(--background-color-fifth);
+    color: var(--text-color-third);
+    border-color: var(--background-color-fifth);
+}
+
+.actionButton.primary:hover {
+    background-color: var(--background-color-six);
+}
+
+.actionButton.secondary {
+    background-color: var(--background-color-secondary);
+    color: var(--text-color-secondary);
+    border-color: var(--text-color-secondary);
+}
+
+.actionButton.secondary:hover {
+    background-color: var(--background-color-fourth);
+}
+
+.statusInfo {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+    color: var(--text-color-primary);
+}
+
+.statusItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--background-color-fifth);
+}
+
+.tableSection {
+    padding: 1.5rem 2rem;
+}
+
+.loadingContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    color: var(--text-color-primary);
+}
+
+.emptyState {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: var(--text-color-primary);
+}
+
+.emptyState h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+    color: var(--text-color-fourth);
+}
+
+.emptyState p {
+    margin: 0 0 1.5rem 0;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* Estilos para modales */
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--blocked-content);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: var(--background-color-secondary);
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modalHeader {
+    padding: 1.5rem 2rem 1rem;
+    border-bottom: 1px solid var(--border-color-primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modalTitle {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--text-color-fourth);
+    font-weight: 600;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-color-primary);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.closeButton:hover {
+    background-color: var(--background-color-third);
+}
+
+.modalBody {
+    padding: 1.5rem 2rem;
+}
+
+.modalFooter {
+    padding: 1rem 2rem 1.5rem;
+    border-top: 1px solid var(--border-color-primary);
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+/* Estados de elementos */
+.elementoActivo {
+    background-color: var(--lms_caso_estado_nuevo);
+    color: var(--text-color-third);
+}
+
+.elementoPendiente {
+    background-color: var(--lms_caso_estado_pendiente);
+    color: var(--text-color-third);
+}
+
+.elementoEscalado {
+    background-color: var(--lms_caso_estado_escalado);
+    color: var(--text-color-third);
+}
+
+.elementoSolucionado {
+    background-color: var(--lms_caso_estado_solucionado);
+    color: var(--text-color-third);
+}
+
+.elementoEnProceso {
+    background-color: var(--lms_caso_estado_enproceso);
+    color: var(--text-color-fourth);
+}
+
+.elementoCerrado {
+    background-color: var(--lms_caso_estado_cerrado);
+    color: var(--text-color-third);
+}
+
+.elementoExpirado {
+    background-color: var(--lms_caso_estado_expirado);
+    color: var(--text-color-third);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pageContainer {
+        padding: 1rem;
+    }
+    
+    .headerSection {
+        padding: 1.5rem;
+    }
+    
+    .headerTitle {
+        font-size: 1.5rem;
+    }
+    
+    .actionsBar {
+        padding: 1rem;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .leftActions,
+    .rightActions {
+        justify-content: center;
+    }
+    
+    .statusInfo {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .tableSection {
+        padding: 1rem;
+    }
+    
+    .modalContent {
+        width: 95%;
+        margin: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .headerTitle {
+        font-size: 1.25rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .actionButton {
+        flex: 1;
+        justify-content: center;
+    }
+    
+    .statusInfo {
+        font-size: 0.8rem;
+    }
+    
+    .modalHeader {
+        padding: 1rem;
+    }
+    
+    .modalBody {
+        padding: 1rem;
+    }
+    
+    .modalFooter {
+        padding: 1rem;
+        flex-direction: column;
+    }
+}
+
+.btnExport {
+    min-width: 150px;
+    height: 40px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background-color: var(--background-color-secondary);
+    color: var(--background-color-fifth);
+    border: 1px solid var(--background-color-fifth);
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 400 !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.btnExport:hover {
+    background-color: var(--background-color-fifth);
+    color: var(--background-color-secondary);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

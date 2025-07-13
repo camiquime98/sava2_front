@@ -1,0 +1,103 @@
+.caseRelatedBox {
+    background-color: #FFFBE5; /* #f9fafb o puedes dejar #FFFBE5 si prefieres el original */
+    border: 1px solid #FFD700;
+    padding: 0.75rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+    font-weight: 500;
+    color: var(--text-color-fourth); /* opcional para que quede consistente */
+}
+
+.moduleTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--header-color);
+    margin-bottom: 0.5rem;
+}
+
+.moduleInfo {
+    font-size: 1rem;
+    color: var(--text-color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.moduleInfoHighlight {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color-secondary);
+    background-color: var(--background-color-fourth);
+    padding: 0.75rem;
+    border-radius: 4px;
+}
+
+.input-form-upload {
+    margin-top: 1rem;
+}
+
+.supportInfo {
+    margin-top: 2rem;
+    background-color: var(--background-color-third);
+    padding: 1rem;
+    border-radius: 4px;
+    color: var(--text-color-primary);
+}
+
+.supportInfo h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-color-fourth);
+}
+
+/* Contenedor principal: hace que el formulario use todo el ancho */
+.content {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 1rem;
+}
+
+.fullWidthForm {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0;
+}
+
+/* Estilo para el banner de "Caso relacionado" */
+.caseBanner {
+    background-color: #FFFBE5;
+    border: 1px solid #FFD700;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    font-weight: 500;
+    color: var(--text-color-fourth); /* un gris oscuro o azul */
+}
+
+/* Hace que los campos del formulario se acomoden a 2 columnas en pantallas grandes */
+.sectionInputs {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.sectionInputs > div {
+    width: 100% !important;
+}
+
+/* Info adicional */
+.supportInfo {
+    margin-top: 2rem;
+    background-color: var(--background-color-third);
+    padding: 1rem;
+    border-radius: 4px;
+    color: var(--text-color-primary);
+}
+
+.supportInfo h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-color-fourth);
+}
+
+.field {
+    margin: 20px 15px 15px 15px;
+    font-size: 14px;
+}
