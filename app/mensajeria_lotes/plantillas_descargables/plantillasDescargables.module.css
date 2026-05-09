@@ -1,0 +1,115 @@
+.wrap {
+    padding: 0 0 2rem;
+}
+
+.intro {
+    margin-bottom: 1.75rem;
+    padding: 1.25rem 1.5rem;
+    background-color: var(--surface-ground, #f8f9fa);
+    border-radius: 0.5rem;
+    border-left: 4px solid var(--primary-color, #22c55e);
+}
+
+.intro p {
+    margin: 0;
+    color: var(--text-color-secondary, #495057);
+    font-size: 0.9375rem;
+    line-height: 1.55;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 380px) 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+@media (max-width: 960px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.listTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin: 0 0 0.75rem;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.card {
+    text-align: left;
+    padding: 1rem 1.1rem;
+    border-radius: 0.5rem;
+    border: 2px solid var(--surface-border, #dee2e6);
+    background: var(--surface-card, #fff);
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+    width: 100%;
+}
+
+.card:hover {
+    border-color: var(--primary-color, #22c55e);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cardSelected {
+    border-color: var(--primary-color, #22c55e);
+    box-shadow: 0 0 0 1px var(--primary-color, #22c55e);
+}
+
+.cardName {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin: 0 0 0.35rem;
+}
+
+.cardDesc {
+    margin: 0;
+    font-size: 0.8125rem;
+    color: var(--text-color-secondary, #6c757d);
+    line-height: 1.45;
+}
+
+.previewPanel {
+    background: var(--surface-card, #fff);
+    border: 1px solid var(--surface-border, #dee2e6);
+    border-radius: 0.5rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--surface-border, #dee2e6);
+}
+
+.selectedLabel {
+    font-size: 0.875rem;
+    color: var(--text-color-secondary);
+    flex: 1;
+    min-width: 160px;
+}
+
+.selectedLabel strong {
+    color: var(--text-color);
+}
+
+.hint {
+    margin-top: 1rem;
+    font-size: 0.8125rem;
+    color: var(--text-color-secondary, #6c757d);
+    line-height: 1.5;
+}

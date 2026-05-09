@@ -13,6 +13,7 @@ import FileUploadIcon from '@mui/icons-material/FileUpload'
 import LinkIcon from '@mui/icons-material/Link'
 import FolderZipIcon from '@mui/icons-material/FolderZip'
 import HelpOutlineIcon from '@mui/icons-material/HelpOutline'
+import DownloadIcon from '@mui/icons-material/Download'
 
 const ContentApp = ({ children }) => {
     //* context
@@ -35,6 +36,11 @@ const ContentApp = ({ children }) => {
                         title="Campaña" 
                         icon={CampaignIcon} 
                         href="/mensajeria_lotes/campanas" 
+                    />
+                    <ItemMenu 
+                        title="Plantillas descargables" 
+                        icon={DownloadIcon} 
+                        href="/mensajeria_lotes/plantillas_descargables" 
                     />
                     <ItemMenu 
                         title="Subir Plant. desde Archivo" 
